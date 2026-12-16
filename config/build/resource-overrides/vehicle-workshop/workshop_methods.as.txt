@@ -1,0 +1,191 @@
+      // PSD 资源按原画布坐标排布；新系统状态只存在于本页面。
+      public function configureVehicleWorkshop(skillSlots:int, energyUsed:Number = -1, energyLimit:Number = -1, loadUsed:Number = -1, loadLimit:Number = -1) : void
+      {
+         this.workshopSlotCount = Math.max(0,Math.min(4,skillSlots));
+         this.workshopEnergyUsed = energyUsed;
+         this.workshopEnergyLimit = energyLimit;
+         this.workshopLoadUsed = loadUsed;
+         this.workshopLoadLimit = loadLimit;
+         if(this.vehicleWorkshopUI != null) this.refreshWorkshopState();
+      }
+
+      public function canWorkshopEquipSkill(energyCost:Number) : Boolean
+      {
+         return energyCost >= 0 && this.workshopEnergyUsed >= 0 && this.workshopEnergyLimit >= 0 && this.workshopEnergyUsed + energyCost <= this.workshopEnergyLimit;
+      }
+
+      public function canWorkshopEquipArmor(loadCost:Number) : Boolean
+      {
+         return loadCost >= 0 && this.workshopLoadUsed >= 0 && this.workshopLoadLimit >= 0 && this.workshopLoadUsed + loadCost <= this.workshopLoadLimit;
+      }
+
+      public function isWorkshopSkillSlotOpen(index0:int) : Boolean
+      {
+         return index0 >= 0 && index0 < 4 && this.workshopSlotCount >= 0 && index0 >= 4 - this.workshopSlotCount;
+      }
+
+      private function createVehicleWorkshop() : Sprite
+      {
+         var panel0:Sprite = new Sprite();
+         var i:int = 0;
+         var x0:Number = 0;
+         var slot0:Sprite = null;
+         var back0:Sprite = null;
+         var preview0:Sprite = null;
+         panel0.x = (Game.stageWidth - 640) / 2;
+         panel0.y = (Game.stageHeight - 420) / 2;
+         panel0.graphics.beginFill(0x061A27,0.98);
+         panel0.graphics.drawRect(11,33,618,376);
+         panel0.graphics.endFill();
+         this.workshopImage(panel0,"frame.png",11,33);
+         this.workshopText(panel0,"车辆改装中心",18,5,350,24,18,0xFFFF00);
+         back0 = new Sprite();
+         back0.x = 543; back0.y = 5;
+         back0.graphics.lineStyle(1,0x2986AA);
+         back0.graphics.beginFill(0x0C3042);
+         back0.graphics.drawRect(0,0,82,24);
+         back0.graphics.endFill();
+         this.workshopText(back0,"返回",22,1,60,22,14,0xFFFFFF);
+         back0.mouseChildren = false; back0.buttonMode = true;
+         back0.addEventListener(MouseEvent.CLICK,this.futurePanelBack);
+         panel0.addChild(back0);
+         this.workshopSkillSlots = [];
+         for(i = 0; i < 4; i++)
+         {
+            x0 = [16,102,282,379][i];
+            slot0 = this.workshopSlot(panel0,"skill-slot.png","",x0,38,56,56,"技能芯片槽 " + (i + 1));
+            slot0.name = "skillSlot" + i;
+            this.workshopImage(slot0,"skill-locked.png",0,0,"locked");
+            this.workshopSkillSlots.push(slot0);
+            this.workshopSlot(panel0,"skill-preview" + (i + 1) + ".png","skill-preview" + (i + 1) + "-hover.png",[16,102,280,377][i],122,58,58,"技能预览 " + (i + 1));
+         }
+         this.workshopSlot(panel0,"core.png","core-hover.png",186,64,74,88,"芯核：决定技能槽数量");
+         preview0 = new Sprite();
+         this.workshopImage(preview0,"vehicle-shadow.png",84,361);
+         this.workshopImage(preview0,"vehicle.png",81,250);
+         this.workshopImage(preview0,"armor-front.png",274,254);
+         this.workshopImage(preview0,"armor-core.png",185,242);
+         this.workshopImage(preview0,"armor-rear.png",102,243);
+         panel0.addChild(preview0);
+         this.workshopText(panel0,"车辆预览",148,207,150,20,12,0x95B9C8);
+         this.workshopSlot(panel0,"armor-slot-rear.png","armor-slot-rear-hover.png",54,323,54,54,"后装甲：装备仅检查负载点数");
+         this.workshopSlot(panel0,"armor-slot-core.png","armor-slot-core-hover.png",188,350,54,54,"核心装甲：装备仅检查负载点数");
+         this.workshopSlot(panel0,"armor-slot-front.png","armor-slot-front-hover.png",346,199,54,54,"前装甲：装备仅检查负载点数");
+         this.workshopImage(panel0,"points.png",14,196);
+         this.workshopEnergyText = this.workshopText(panel0,"",22,197,100,19,11,0xE4F6FF);
+         this.workshopLoadText = this.workshopText(panel0,"",22,215,100,18,11,0xE4F6FF);
+         this.workshopCoreTab = this.workshopSlot(panel0,"tab-core.png","tab-core-hover.png",484,32,68,30,"芯核与技能芯片背包");
+         this.workshopCoreTab.name = "coreSkill";
+         this.workshopText(this.workshopCoreTab,"芯核·技能",4,7,64,22,12,0xFFFFFF);
+         this.workshopCoreTab.addEventListener(MouseEvent.CLICK,this.workshopTabClick);
+         this.workshopArmorTab = this.workshopSlot(panel0,"tab-armor.png","tab-armor-hover.png",552,32,68,30,"装甲背包");
+         this.workshopArmorTab.name = "armor";
+         this.workshopText(this.workshopArmorTab,"装甲",19,7,48,22,12,0xFFFFFF);
+         this.workshopArmorTab.addEventListener(MouseEvent.CLICK,this.workshopTabClick);
+         for(i = 0; i < 15; i++)
+         {
+            slot0 = this.workshopSlot(panel0,"bag-slot.png","",453 + i % 3 * 58,66 + int(i / 3) * 58,56,56,"背包栏位");
+            slot0.name = "bagSlot" + i;
+         }
+         this.workshopText(panel0,"芯核 / 技能芯片",456,359,170,23,12,0xA6D8EB).name = "bagTitle";
+         this.workshopText(panel0,"暂无物品",485,382,130,22,12,0x95B9C8);
+         this.workshopHintText = this.workshopText(panel0,"",18,411,610,23,12,0xC3EAF5);
+         return panel0;
+      }
+
+      private function workshopText(parent0:Sprite, text0:String, x0:Number, y0:Number, w0:Number, h0:Number, size0:int, color0:uint) : TextField
+      {
+         var field0:TextField = new TextField();
+         field0.defaultTextFormat = new TextFormat("宋体",size0,color0);
+         field0.text = text0; field0.x = x0; field0.y = y0;
+         field0.width = w0; field0.height = h0;
+         field0.selectable = false; field0.mouseEnabled = false;
+         parent0.addChild(field0);
+         return field0;
+      }
+
+      private function workshopImage(parent0:Sprite, file0:String, x0:Number, y0:Number, name0:String = "") : Loader
+      {
+         var loader0:Loader = new Loader();
+         loader0.x = x0; loader0.y = y0; loader0.name = name0;
+         loader0.mouseEnabled = false; loader0.mouseChildren = false;
+         loader0.contentLoaderInfo.addEventListener(IOErrorEvent.IO_ERROR,this.workshopImageError);
+         parent0.addChild(loader0);
+         loader0.load(new URLRequest("ui/vehicle-workshop/" + file0));
+         return loader0;
+      }
+
+      private function workshopImageError(e:IOErrorEvent) : void
+      {
+         if(this.workshopHintText != null) this.workshopHintText.text = "部分界面素材未加载，请重新构建后启动。";
+      }
+
+      private function workshopSlot(parent0:Sprite, normal0:String, hover0:String, x0:Number, y0:Number, w0:Number, h0:Number, tip0:String) : Sprite
+      {
+         var slot0:Sprite = new Sprite();
+         var hit0:Sprite = new Sprite();
+         var image0:Loader = null;
+         slot0.x = x0; slot0.y = y0;
+         slot0.mouseChildren = false; slot0.buttonMode = true;
+         hit0.name = "hit";
+         hit0.graphics.beginFill(0,0);
+         hit0.graphics.drawRect(0,0,w0,h0);
+         hit0.graphics.endFill();
+         slot0.addChild(hit0);
+         this.workshopImage(slot0,normal0,0,0,"normal");
+         if(hover0 != "")
+         {
+            image0 = this.workshopImage(slot0,hover0,0,0,"hover");
+            image0.visible = false;
+         }
+         this.workshopText(slot0,tip0,0,0,1,1,1,0).visible = false;
+         slot0.getChildAt(slot0.numChildren - 1).name = "tip";
+         slot0.addEventListener(MouseEvent.ROLL_OVER,this.workshopSlotOver);
+         slot0.addEventListener(MouseEvent.ROLL_OUT,this.workshopSlotOut);
+         parent0.addChild(slot0);
+         return slot0;
+      }
+
+      private function workshopSlotOver(e:MouseEvent) : void
+      {
+         var slot0:Sprite = e.currentTarget as Sprite;
+         var hover0:DisplayObject = slot0.getChildByName("hover");
+         if(hover0 != null) hover0.visible = true;
+         this.workshopHintText.text = (slot0.getChildByName("tip") as TextField).text;
+      }
+
+      private function workshopSlotOut(e:MouseEvent) : void
+      {
+         var slot0:Sprite = e.currentTarget as Sprite;
+         var hover0:DisplayObject = slot0.getChildByName("hover");
+         if(hover0 != null) hover0.visible = false;
+         this.workshopHintText.text = "";
+      }
+
+      private function workshopTabClick(e:MouseEvent) : void
+      {
+         this.workshopBackpackType = e.currentTarget.name;
+         (this.vehicleWorkshopUI.getChildByName("bagTitle") as TextField).text = this.workshopBackpackType == "armor" ? "装甲" : "芯核 / 技能芯片";
+         this.workshopCoreTab.alpha = this.workshopBackpackType == "coreSkill" ? 1 : 0.65;
+         this.workshopArmorTab.alpha = this.workshopBackpackType == "armor" ? 1 : 0.65;
+      }
+
+      private function refreshWorkshopState() : void
+      {
+         var i:int = 0;
+         var slot0:Sprite = null;
+         var open0:Boolean = false;
+         for(i = 0; i < 4; i++)
+         {
+            slot0 = this.workshopSkillSlots[i];
+            open0 = this.isWorkshopSkillSlotOpen(i);
+            slot0.mouseEnabled = open0;
+            slot0.buttonMode = open0;
+            slot0.getChildByName("locked").visible = !open0;
+         }
+         this.workshopEnergyText.text = this.workshopEnergyLimit < 0 || this.workshopEnergyUsed < 0 ? "能量 未配置" : "能量 " + this.workshopEnergyUsed + "/" + this.workshopEnergyLimit;
+         this.workshopLoadText.text = this.workshopLoadLimit < 0 || this.workshopLoadUsed < 0 ? "负载 未配置" : "负载 " + this.workshopLoadUsed + "/" + this.workshopLoadLimit;
+         this.workshopArmorTab.alpha = this.workshopBackpackType == "armor" ? 1 : 0.65;
+         this.workshopCoreTab.alpha = this.workshopBackpackType == "coreSkill" ? 1 : 0.65;
+      }
+

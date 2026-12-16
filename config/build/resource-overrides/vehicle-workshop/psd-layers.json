@@ -1,0 +1,5389 @@
+{
+  "source_sha256": "813dd3c28f702aac922a41ec691b85b7d08fc2ecebb4a0cddfe65fa865d0eb4d",
+  "width": 640,
+  "height": 420,
+  "layers": [
+    {
+      "index": 0,
+      "name": "包边框架UI",
+      "divider": 0,
+      "bounds": [
+        11,
+        33,
+        629,
+        409
+      ],
+      "channels": [
+        [
+          -1,
+          10026
+        ],
+        [
+          0,
+          10718
+        ],
+        [
+          1,
+          14066
+        ],
+        [
+          2,
+          14066
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "00.png"
+    },
+    {
+      "index": 1,
+      "name": "</Layer group>",
+      "divider": 3,
+      "bounds": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "channels": [
+        [
+          -1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0
+    },
+    {
+      "index": 2,
+      "name": "芯核技能芯片背包按键栏",
+      "divider": 0,
+      "bounds": [
+        484,
+        32,
+        552,
+        62
+      ],
+      "channels": [
+        [
+          -1,
+          238
+        ],
+        [
+          0,
+          496
+        ],
+        [
+          1,
+          498
+        ],
+        [
+          2,
+          498
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "02.png"
+    },
+    {
+      "index": 3,
+      "name": "芯核及技能芯片背包按键栏高亮",
+      "divider": 0,
+      "bounds": [
+        484,
+        32,
+        552,
+        62
+      ],
+      "channels": [
+        [
+          -1,
+          1299
+        ],
+        [
+          0,
+          122
+        ],
+        [
+          1,
+          1573
+        ],
+        [
+          2,
+          1456
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "03.png"
+    },
+    {
+      "index": 4,
+      "name": "装甲背包按键放置栏",
+      "divider": 0,
+      "bounds": [
+        552,
+        32,
+        620,
+        62
+      ],
+      "channels": [
+        [
+          -1,
+          238
+        ],
+        [
+          0,
+          496
+        ],
+        [
+          1,
+          498
+        ],
+        [
+          2,
+          498
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "04.png"
+    },
+    {
+      "index": 5,
+      "name": "装甲背包按键放置栏高亮",
+      "divider": 0,
+      "bounds": [
+        552,
+        32,
+        620,
+        62
+      ],
+      "channels": [
+        [
+          -1,
+          1299
+        ],
+        [
+          0,
+          122
+        ],
+        [
+          1,
+          1573
+        ],
+        [
+          2,
+          1456
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "05.png"
+    },
+    {
+      "index": 6,
+      "name": "背包切换按键UI",
+      "divider": 2,
+      "bounds": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "channels": [
+        [
+          -1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "children": [
+        {
+          "index": 5,
+          "name": "装甲背包按键放置栏高亮",
+          "divider": 0,
+          "bounds": [
+            552,
+            32,
+            620,
+            62
+          ],
+          "channels": [
+            [
+              -1,
+              1299
+            ],
+            [
+              0,
+              122
+            ],
+            [
+              1,
+              1573
+            ],
+            [
+              2,
+              1456
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "05.png"
+        },
+        {
+          "index": 4,
+          "name": "装甲背包按键放置栏",
+          "divider": 0,
+          "bounds": [
+            552,
+            32,
+            620,
+            62
+          ],
+          "channels": [
+            [
+              -1,
+              238
+            ],
+            [
+              0,
+              496
+            ],
+            [
+              1,
+              498
+            ],
+            [
+              2,
+              498
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "04.png"
+        },
+        {
+          "index": 3,
+          "name": "芯核及技能芯片背包按键栏高亮",
+          "divider": 0,
+          "bounds": [
+            484,
+            32,
+            552,
+            62
+          ],
+          "channels": [
+            [
+              -1,
+              1299
+            ],
+            [
+              0,
+              122
+            ],
+            [
+              1,
+              1573
+            ],
+            [
+              2,
+              1456
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "03.png"
+        },
+        {
+          "index": 2,
+          "name": "芯核技能芯片背包按键栏",
+          "divider": 0,
+          "bounds": [
+            484,
+            32,
+            552,
+            62
+          ],
+          "channels": [
+            [
+              -1,
+              238
+            ],
+            [
+              0,
+              496
+            ],
+            [
+              1,
+              498
+            ],
+            [
+              2,
+              498
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "02.png"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "name": "</Layer group>",
+      "divider": 3,
+      "bounds": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "channels": [
+        [
+          -1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0
+    },
+    {
+      "index": 8,
+      "name": "芯核放置栏",
+      "divider": 0,
+      "bounds": [
+        186,
+        64,
+        260,
+        152
+      ],
+      "channels": [
+        [
+          -1,
+          1998
+        ],
+        [
+          0,
+          3631
+        ],
+        [
+          1,
+          4241
+        ],
+        [
+          2,
+          4259
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "08.png"
+    },
+    {
+      "index": 9,
+      "name": "芯核放置栏高亮",
+      "divider": 0,
+      "bounds": [
+        186,
+        64,
+        260,
+        152
+      ],
+      "channels": [
+        [
+          -1,
+          1998
+        ],
+        [
+          0,
+          2647
+        ],
+        [
+          1,
+          4618
+        ],
+        [
+          2,
+          4641
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "09.png"
+    },
+    {
+      "index": 10,
+      "name": "芯核放置栏UI",
+      "divider": 2,
+      "bounds": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "channels": [
+        [
+          -1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "children": [
+        {
+          "index": 9,
+          "name": "芯核放置栏高亮",
+          "divider": 0,
+          "bounds": [
+            186,
+            64,
+            260,
+            152
+          ],
+          "channels": [
+            [
+              -1,
+              1998
+            ],
+            [
+              0,
+              2647
+            ],
+            [
+              1,
+              4618
+            ],
+            [
+              2,
+              4641
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "09.png"
+        },
+        {
+          "index": 8,
+          "name": "芯核放置栏",
+          "divider": 0,
+          "bounds": [
+            186,
+            64,
+            260,
+            152
+          ],
+          "channels": [
+            [
+              -1,
+              1998
+            ],
+            [
+              0,
+              3631
+            ],
+            [
+              1,
+              4241
+            ],
+            [
+              2,
+              4259
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "08.png"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "name": "</Layer group>",
+      "divider": 3,
+      "bounds": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "channels": [
+        [
+          -1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0
+    },
+    {
+      "index": 12,
+      "name": "阴影",
+      "divider": 0,
+      "bounds": [
+        84,
+        361,
+        359,
+        393
+      ],
+      "channels": [
+        [
+          -1,
+          508
+        ],
+        [
+          0,
+          258
+        ],
+        [
+          1,
+          258
+        ],
+        [
+          2,
+          258
+        ]
+      ],
+      "opacity": 153,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "12.png"
+    },
+    {
+      "index": 13,
+      "name": "后装甲未显示",
+      "divider": 0,
+      "bounds": [
+        102,
+        243,
+        183,
+        365
+      ],
+      "channels": [
+        [
+          -1,
+          880
+        ],
+        [
+          0,
+          490
+        ],
+        [
+          1,
+          490
+        ],
+        [
+          2,
+          490
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "13.png"
+    },
+    {
+      "index": 14,
+      "name": "核心装甲未显示",
+      "divider": 0,
+      "bounds": [
+        185,
+        242,
+        290,
+        365
+      ],
+      "channels": [
+        [
+          -1,
+          862
+        ],
+        [
+          0,
+          716
+        ],
+        [
+          1,
+          716
+        ],
+        [
+          2,
+          716
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "14.png"
+    },
+    {
+      "index": 15,
+      "name": "前装甲未显示",
+      "divider": 0,
+      "bounds": [
+        274,
+        254,
+        368,
+        365
+      ],
+      "channels": [
+        [
+          -1,
+          862
+        ],
+        [
+          0,
+          620
+        ],
+        [
+          1,
+          620
+        ],
+        [
+          2,
+          620
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "15.png"
+    },
+    {
+      "index": 16,
+      "name": "后装甲显示",
+      "divider": 0,
+      "bounds": [
+        102,
+        243,
+        183,
+        365
+      ],
+      "channels": [
+        [
+          -1,
+          918
+        ],
+        [
+          0,
+          5954
+        ],
+        [
+          1,
+          5908
+        ],
+        [
+          2,
+          5801
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "16.png"
+    },
+    {
+      "index": 17,
+      "name": "核心装甲显示",
+      "divider": 0,
+      "bounds": [
+        185,
+        242,
+        290,
+        365
+      ],
+      "channels": [
+        [
+          -1,
+          1014
+        ],
+        [
+          0,
+          7205
+        ],
+        [
+          1,
+          7087
+        ],
+        [
+          2,
+          7093
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "17.png"
+    },
+    {
+      "index": 18,
+      "name": "前装甲显示",
+      "divider": 0,
+      "bounds": [
+        274,
+        254,
+        368,
+        365
+      ],
+      "channels": [
+        [
+          -1,
+          1025
+        ],
+        [
+          0,
+          7548
+        ],
+        [
+          1,
+          7444
+        ],
+        [
+          2,
+          7376
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "18.png"
+    },
+    {
+      "index": 19,
+      "name": "图层 3",
+      "divider": 0,
+      "bounds": [
+        81,
+        250,
+        373,
+        354
+      ],
+      "channels": [
+        [
+          -1,
+          1112
+        ],
+        [
+          0,
+          1458
+        ],
+        [
+          1,
+          1694
+        ],
+        [
+          2,
+          1475
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "19.png"
+    },
+    {
+      "index": 20,
+      "name": "车辆贴图",
+      "divider": 2,
+      "bounds": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "channels": [
+        [
+          -1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "children": [
+        {
+          "index": 19,
+          "name": "图层 3",
+          "divider": 0,
+          "bounds": [
+            81,
+            250,
+            373,
+            354
+          ],
+          "channels": [
+            [
+              -1,
+              1112
+            ],
+            [
+              0,
+              1458
+            ],
+            [
+              1,
+              1694
+            ],
+            [
+              2,
+              1475
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "19.png"
+        },
+        {
+          "index": 18,
+          "name": "前装甲显示",
+          "divider": 0,
+          "bounds": [
+            274,
+            254,
+            368,
+            365
+          ],
+          "channels": [
+            [
+              -1,
+              1025
+            ],
+            [
+              0,
+              7548
+            ],
+            [
+              1,
+              7444
+            ],
+            [
+              2,
+              7376
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "18.png"
+        },
+        {
+          "index": 17,
+          "name": "核心装甲显示",
+          "divider": 0,
+          "bounds": [
+            185,
+            242,
+            290,
+            365
+          ],
+          "channels": [
+            [
+              -1,
+              1014
+            ],
+            [
+              0,
+              7205
+            ],
+            [
+              1,
+              7087
+            ],
+            [
+              2,
+              7093
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "17.png"
+        },
+        {
+          "index": 16,
+          "name": "后装甲显示",
+          "divider": 0,
+          "bounds": [
+            102,
+            243,
+            183,
+            365
+          ],
+          "channels": [
+            [
+              -1,
+              918
+            ],
+            [
+              0,
+              5954
+            ],
+            [
+              1,
+              5908
+            ],
+            [
+              2,
+              5801
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "16.png"
+        },
+        {
+          "index": 15,
+          "name": "前装甲未显示",
+          "divider": 0,
+          "bounds": [
+            274,
+            254,
+            368,
+            365
+          ],
+          "channels": [
+            [
+              -1,
+              862
+            ],
+            [
+              0,
+              620
+            ],
+            [
+              1,
+              620
+            ],
+            [
+              2,
+              620
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "15.png"
+        },
+        {
+          "index": 14,
+          "name": "核心装甲未显示",
+          "divider": 0,
+          "bounds": [
+            185,
+            242,
+            290,
+            365
+          ],
+          "channels": [
+            [
+              -1,
+              862
+            ],
+            [
+              0,
+              716
+            ],
+            [
+              1,
+              716
+            ],
+            [
+              2,
+              716
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "14.png"
+        },
+        {
+          "index": 13,
+          "name": "后装甲未显示",
+          "divider": 0,
+          "bounds": [
+            102,
+            243,
+            183,
+            365
+          ],
+          "channels": [
+            [
+              -1,
+              880
+            ],
+            [
+              0,
+              490
+            ],
+            [
+              1,
+              490
+            ],
+            [
+              2,
+              490
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "13.png"
+        },
+        {
+          "index": 12,
+          "name": "阴影",
+          "divider": 0,
+          "bounds": [
+            84,
+            361,
+            359,
+            393
+          ],
+          "channels": [
+            [
+              -1,
+              508
+            ],
+            [
+              0,
+              258
+            ],
+            [
+              1,
+              258
+            ],
+            [
+              2,
+              258
+            ]
+          ],
+          "opacity": 153,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "12.png"
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "name": "</Layer group>",
+      "divider": 3,
+      "bounds": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "channels": [
+        [
+          -1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0
+    },
+    {
+      "index": 22,
+      "name": "背包5排3栏",
+      "divider": 0,
+      "bounds": [
+        569,
+        299,
+        625,
+        355
+      ],
+      "channels": [
+        [
+          -1,
+          2281
+        ],
+        [
+          0,
+          2456
+        ],
+        [
+          1,
+          2570
+        ],
+        [
+          2,
+          2724
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "22.png"
+    },
+    {
+      "index": 23,
+      "name": "背包2排1栏",
+      "divider": 0,
+      "bounds": [
+        453,
+        124,
+        509,
+        180
+      ],
+      "channels": [
+        [
+          -1,
+          2281
+        ],
+        [
+          0,
+          2456
+        ],
+        [
+          1,
+          2570
+        ],
+        [
+          2,
+          2724
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "23.png"
+    },
+    {
+      "index": 24,
+      "name": "背包1排3栏",
+      "divider": 0,
+      "bounds": [
+        569,
+        66,
+        625,
+        122
+      ],
+      "channels": [
+        [
+          -1,
+          2281
+        ],
+        [
+          0,
+          2456
+        ],
+        [
+          1,
+          2570
+        ],
+        [
+          2,
+          2724
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "24.png"
+    },
+    {
+      "index": 25,
+      "name": "背包1排2栏",
+      "divider": 0,
+      "bounds": [
+        511,
+        66,
+        567,
+        122
+      ],
+      "channels": [
+        [
+          -1,
+          2281
+        ],
+        [
+          0,
+          2456
+        ],
+        [
+          1,
+          2570
+        ],
+        [
+          2,
+          2724
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "25.png"
+    },
+    {
+      "index": 26,
+      "name": "背包翻页按键位置提示",
+      "divider": 0,
+      "bounds": [
+        451,
+        362,
+        626,
+        401
+      ],
+      "channels": [
+        [
+          -1,
+          236
+        ],
+        [
+          0,
+          344
+        ],
+        [
+          1,
+          344
+        ],
+        [
+          2,
+          236
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "26.png"
+    },
+    {
+      "index": 27,
+      "name": "背包1排1栏",
+      "divider": 0,
+      "bounds": [
+        453,
+        66,
+        509,
+        122
+      ],
+      "channels": [
+        [
+          -1,
+          2281
+        ],
+        [
+          0,
+          2456
+        ],
+        [
+          1,
+          2570
+        ],
+        [
+          2,
+          2724
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "27.png"
+    },
+    {
+      "index": 28,
+      "name": "背包栏高亮",
+      "divider": 0,
+      "bounds": [
+        453,
+        66,
+        509,
+        122
+      ],
+      "channels": [
+        [
+          -1,
+          2453
+        ],
+        [
+          0,
+          2460
+        ],
+        [
+          1,
+          2821
+        ],
+        [
+          2,
+          2821
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "28.png"
+    },
+    {
+      "index": 29,
+      "name": "配件背包栏排列例示",
+      "divider": 1,
+      "bounds": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "channels": [
+        [
+          -1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "children": [
+        {
+          "index": 28,
+          "name": "背包栏高亮",
+          "divider": 0,
+          "bounds": [
+            453,
+            66,
+            509,
+            122
+          ],
+          "channels": [
+            [
+              -1,
+              2453
+            ],
+            [
+              0,
+              2460
+            ],
+            [
+              1,
+              2821
+            ],
+            [
+              2,
+              2821
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "28.png"
+        },
+        {
+          "index": 27,
+          "name": "背包1排1栏",
+          "divider": 0,
+          "bounds": [
+            453,
+            66,
+            509,
+            122
+          ],
+          "channels": [
+            [
+              -1,
+              2281
+            ],
+            [
+              0,
+              2456
+            ],
+            [
+              1,
+              2570
+            ],
+            [
+              2,
+              2724
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "27.png"
+        },
+        {
+          "index": 26,
+          "name": "背包翻页按键位置提示",
+          "divider": 0,
+          "bounds": [
+            451,
+            362,
+            626,
+            401
+          ],
+          "channels": [
+            [
+              -1,
+              236
+            ],
+            [
+              0,
+              344
+            ],
+            [
+              1,
+              344
+            ],
+            [
+              2,
+              236
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "26.png"
+        },
+        {
+          "index": 25,
+          "name": "背包1排2栏",
+          "divider": 0,
+          "bounds": [
+            511,
+            66,
+            567,
+            122
+          ],
+          "channels": [
+            [
+              -1,
+              2281
+            ],
+            [
+              0,
+              2456
+            ],
+            [
+              1,
+              2570
+            ],
+            [
+              2,
+              2724
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "25.png"
+        },
+        {
+          "index": 24,
+          "name": "背包1排3栏",
+          "divider": 0,
+          "bounds": [
+            569,
+            66,
+            625,
+            122
+          ],
+          "channels": [
+            [
+              -1,
+              2281
+            ],
+            [
+              0,
+              2456
+            ],
+            [
+              1,
+              2570
+            ],
+            [
+              2,
+              2724
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "24.png"
+        },
+        {
+          "index": 23,
+          "name": "背包2排1栏",
+          "divider": 0,
+          "bounds": [
+            453,
+            124,
+            509,
+            180
+          ],
+          "channels": [
+            [
+              -1,
+              2281
+            ],
+            [
+              0,
+              2456
+            ],
+            [
+              1,
+              2570
+            ],
+            [
+              2,
+              2724
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "23.png"
+        },
+        {
+          "index": 22,
+          "name": "背包5排3栏",
+          "divider": 0,
+          "bounds": [
+            569,
+            299,
+            625,
+            355
+          ],
+          "channels": [
+            [
+              -1,
+              2281
+            ],
+            [
+              0,
+              2456
+            ],
+            [
+              1,
+              2570
+            ],
+            [
+              2,
+              2724
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "22.png"
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "name": "</Layer group>",
+      "divider": 3,
+      "bounds": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "channels": [
+        [
+          -1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0
+    },
+    {
+      "index": 31,
+      "name": "前装甲栏",
+      "divider": 0,
+      "bounds": [
+        346,
+        199,
+        400,
+        253
+      ],
+      "channels": [
+        [
+          -1,
+          2574
+        ],
+        [
+          0,
+          2066
+        ],
+        [
+          1,
+          2181
+        ],
+        [
+          2,
+          2344
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "31.png"
+    },
+    {
+      "index": 32,
+      "name": "核心装甲栏",
+      "divider": 0,
+      "bounds": [
+        188,
+        350,
+        242,
+        404
+      ],
+      "channels": [
+        [
+          -1,
+          2574
+        ],
+        [
+          0,
+          2066
+        ],
+        [
+          1,
+          2181
+        ],
+        [
+          2,
+          2344
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "32.png"
+    },
+    {
+      "index": 33,
+      "name": "后装甲栏",
+      "divider": 0,
+      "bounds": [
+        54,
+        323,
+        108,
+        377
+      ],
+      "channels": [
+        [
+          -1,
+          2574
+        ],
+        [
+          0,
+          2066
+        ],
+        [
+          1,
+          2181
+        ],
+        [
+          2,
+          2344
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "33.png"
+    },
+    {
+      "index": 34,
+      "name": "前装甲栏高亮",
+      "divider": 0,
+      "bounds": [
+        346,
+        199,
+        400,
+        253
+      ],
+      "channels": [
+        [
+          -1,
+          2659
+        ],
+        [
+          0,
+          2071
+        ],
+        [
+          1,
+          2457
+        ],
+        [
+          2,
+          2457
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "34.png"
+    },
+    {
+      "index": 35,
+      "name": "核心装甲栏高亮",
+      "divider": 0,
+      "bounds": [
+        188,
+        350,
+        242,
+        404
+      ],
+      "channels": [
+        [
+          -1,
+          2659
+        ],
+        [
+          0,
+          2071
+        ],
+        [
+          1,
+          2457
+        ],
+        [
+          2,
+          2457
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "35.png"
+    },
+    {
+      "index": 36,
+      "name": "后装甲栏高亮",
+      "divider": 0,
+      "bounds": [
+        54,
+        323,
+        108,
+        377
+      ],
+      "channels": [
+        [
+          -1,
+          2659
+        ],
+        [
+          0,
+          2071
+        ],
+        [
+          1,
+          2457
+        ],
+        [
+          2,
+          2457
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "36.png"
+    },
+    {
+      "index": 37,
+      "name": "车辆装甲放置栏",
+      "divider": 2,
+      "bounds": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "channels": [
+        [
+          -1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "children": [
+        {
+          "index": 36,
+          "name": "后装甲栏高亮",
+          "divider": 0,
+          "bounds": [
+            54,
+            323,
+            108,
+            377
+          ],
+          "channels": [
+            [
+              -1,
+              2659
+            ],
+            [
+              0,
+              2071
+            ],
+            [
+              1,
+              2457
+            ],
+            [
+              2,
+              2457
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "36.png"
+        },
+        {
+          "index": 35,
+          "name": "核心装甲栏高亮",
+          "divider": 0,
+          "bounds": [
+            188,
+            350,
+            242,
+            404
+          ],
+          "channels": [
+            [
+              -1,
+              2659
+            ],
+            [
+              0,
+              2071
+            ],
+            [
+              1,
+              2457
+            ],
+            [
+              2,
+              2457
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "35.png"
+        },
+        {
+          "index": 34,
+          "name": "前装甲栏高亮",
+          "divider": 0,
+          "bounds": [
+            346,
+            199,
+            400,
+            253
+          ],
+          "channels": [
+            [
+              -1,
+              2659
+            ],
+            [
+              0,
+              2071
+            ],
+            [
+              1,
+              2457
+            ],
+            [
+              2,
+              2457
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "34.png"
+        },
+        {
+          "index": 33,
+          "name": "后装甲栏",
+          "divider": 0,
+          "bounds": [
+            54,
+            323,
+            108,
+            377
+          ],
+          "channels": [
+            [
+              -1,
+              2574
+            ],
+            [
+              0,
+              2066
+            ],
+            [
+              1,
+              2181
+            ],
+            [
+              2,
+              2344
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "33.png"
+        },
+        {
+          "index": 32,
+          "name": "核心装甲栏",
+          "divider": 0,
+          "bounds": [
+            188,
+            350,
+            242,
+            404
+          ],
+          "channels": [
+            [
+              -1,
+              2574
+            ],
+            [
+              0,
+              2066
+            ],
+            [
+              1,
+              2181
+            ],
+            [
+              2,
+              2344
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "32.png"
+        },
+        {
+          "index": 31,
+          "name": "前装甲栏",
+          "divider": 0,
+          "bounds": [
+            346,
+            199,
+            400,
+            253
+          ],
+          "channels": [
+            [
+              -1,
+              2574
+            ],
+            [
+              0,
+              2066
+            ],
+            [
+              1,
+              2181
+            ],
+            [
+              2,
+              2344
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "31.png"
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "name": "</Layer group>",
+      "divider": 3,
+      "bounds": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "channels": [
+        [
+          -1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0
+    },
+    {
+      "index": 39,
+      "name": "技能图标4",
+      "divider": 0,
+      "bounds": [
+        377,
+        122,
+        435,
+        180
+      ],
+      "channels": [
+        [
+          -1,
+          578
+        ],
+        [
+          0,
+          1117
+        ],
+        [
+          1,
+          1115
+        ],
+        [
+          2,
+          1091
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "39.png"
+    },
+    {
+      "index": 40,
+      "name": "技能图标4高亮",
+      "divider": 0,
+      "bounds": [
+        377,
+        122,
+        435,
+        180
+      ],
+      "channels": [
+        [
+          -1,
+          578
+        ],
+        [
+          0,
+          1138
+        ],
+        [
+          1,
+          1120
+        ],
+        [
+          2,
+          1113
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "40.png"
+    },
+    {
+      "index": 41,
+      "name": "技能图标3",
+      "divider": 0,
+      "bounds": [
+        280,
+        122,
+        338,
+        180
+      ],
+      "channels": [
+        [
+          -1,
+          578
+        ],
+        [
+          0,
+          1117
+        ],
+        [
+          1,
+          1115
+        ],
+        [
+          2,
+          1091
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "41.png"
+    },
+    {
+      "index": 42,
+      "name": "技能图标3高亮",
+      "divider": 0,
+      "bounds": [
+        280,
+        122,
+        338,
+        180
+      ],
+      "channels": [
+        [
+          -1,
+          578
+        ],
+        [
+          0,
+          1138
+        ],
+        [
+          1,
+          1120
+        ],
+        [
+          2,
+          1113
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "42.png"
+    },
+    {
+      "index": 43,
+      "name": "技能图标2",
+      "divider": 0,
+      "bounds": [
+        102,
+        122,
+        160,
+        180
+      ],
+      "channels": [
+        [
+          -1,
+          578
+        ],
+        [
+          0,
+          1117
+        ],
+        [
+          1,
+          1115
+        ],
+        [
+          2,
+          1091
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "43.png"
+    },
+    {
+      "index": 44,
+      "name": "技能图标2高亮",
+      "divider": 0,
+      "bounds": [
+        102,
+        122,
+        160,
+        180
+      ],
+      "channels": [
+        [
+          -1,
+          578
+        ],
+        [
+          0,
+          1138
+        ],
+        [
+          1,
+          1120
+        ],
+        [
+          2,
+          1113
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "44.png"
+    },
+    {
+      "index": 45,
+      "name": "技能图标1",
+      "divider": 0,
+      "bounds": [
+        16,
+        122,
+        74,
+        180
+      ],
+      "channels": [
+        [
+          -1,
+          578
+        ],
+        [
+          0,
+          1117
+        ],
+        [
+          1,
+          1115
+        ],
+        [
+          2,
+          1091
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "45.png"
+    },
+    {
+      "index": 46,
+      "name": "技能图标1高亮",
+      "divider": 0,
+      "bounds": [
+        16,
+        122,
+        74,
+        180
+      ],
+      "channels": [
+        [
+          -1,
+          578
+        ],
+        [
+          0,
+          1138
+        ],
+        [
+          1,
+          1120
+        ],
+        [
+          2,
+          1113
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "46.png"
+    },
+    {
+      "index": 47,
+      "name": "芯片技能图标预览位",
+      "divider": 2,
+      "bounds": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "channels": [
+        [
+          -1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "children": [
+        {
+          "index": 46,
+          "name": "技能图标1高亮",
+          "divider": 0,
+          "bounds": [
+            16,
+            122,
+            74,
+            180
+          ],
+          "channels": [
+            [
+              -1,
+              578
+            ],
+            [
+              0,
+              1138
+            ],
+            [
+              1,
+              1120
+            ],
+            [
+              2,
+              1113
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "46.png"
+        },
+        {
+          "index": 45,
+          "name": "技能图标1",
+          "divider": 0,
+          "bounds": [
+            16,
+            122,
+            74,
+            180
+          ],
+          "channels": [
+            [
+              -1,
+              578
+            ],
+            [
+              0,
+              1117
+            ],
+            [
+              1,
+              1115
+            ],
+            [
+              2,
+              1091
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "45.png"
+        },
+        {
+          "index": 44,
+          "name": "技能图标2高亮",
+          "divider": 0,
+          "bounds": [
+            102,
+            122,
+            160,
+            180
+          ],
+          "channels": [
+            [
+              -1,
+              578
+            ],
+            [
+              0,
+              1138
+            ],
+            [
+              1,
+              1120
+            ],
+            [
+              2,
+              1113
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "44.png"
+        },
+        {
+          "index": 43,
+          "name": "技能图标2",
+          "divider": 0,
+          "bounds": [
+            102,
+            122,
+            160,
+            180
+          ],
+          "channels": [
+            [
+              -1,
+              578
+            ],
+            [
+              0,
+              1117
+            ],
+            [
+              1,
+              1115
+            ],
+            [
+              2,
+              1091
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "43.png"
+        },
+        {
+          "index": 42,
+          "name": "技能图标3高亮",
+          "divider": 0,
+          "bounds": [
+            280,
+            122,
+            338,
+            180
+          ],
+          "channels": [
+            [
+              -1,
+              578
+            ],
+            [
+              0,
+              1138
+            ],
+            [
+              1,
+              1120
+            ],
+            [
+              2,
+              1113
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "42.png"
+        },
+        {
+          "index": 41,
+          "name": "技能图标3",
+          "divider": 0,
+          "bounds": [
+            280,
+            122,
+            338,
+            180
+          ],
+          "channels": [
+            [
+              -1,
+              578
+            ],
+            [
+              0,
+              1117
+            ],
+            [
+              1,
+              1115
+            ],
+            [
+              2,
+              1091
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "41.png"
+        },
+        {
+          "index": 40,
+          "name": "技能图标4高亮",
+          "divider": 0,
+          "bounds": [
+            377,
+            122,
+            435,
+            180
+          ],
+          "channels": [
+            [
+              -1,
+              578
+            ],
+            [
+              0,
+              1138
+            ],
+            [
+              1,
+              1120
+            ],
+            [
+              2,
+              1113
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "40.png"
+        },
+        {
+          "index": 39,
+          "name": "技能图标4",
+          "divider": 0,
+          "bounds": [
+            377,
+            122,
+            435,
+            180
+          ],
+          "channels": [
+            [
+              -1,
+              578
+            ],
+            [
+              0,
+              1117
+            ],
+            [
+              1,
+              1115
+            ],
+            [
+              2,
+              1091
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "39.png"
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "name": "</Layer group>",
+      "divider": 3,
+      "bounds": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "channels": [
+        [
+          -1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0
+    },
+    {
+      "index": 49,
+      "name": "方位例示4",
+      "divider": 0,
+      "bounds": [
+        102,
+        38,
+        158,
+        94
+      ],
+      "channels": [
+        [
+          -1,
+          2281
+        ],
+        [
+          0,
+          2463
+        ],
+        [
+          1,
+          2567
+        ],
+        [
+          2,
+          2724
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "49.png"
+    },
+    {
+      "index": 50,
+      "name": "方位例示2",
+      "divider": 0,
+      "bounds": [
+        282,
+        38,
+        338,
+        94
+      ],
+      "channels": [
+        [
+          -1,
+          2281
+        ],
+        [
+          0,
+          2463
+        ],
+        [
+          1,
+          2567
+        ],
+        [
+          2,
+          2724
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "50.png"
+    },
+    {
+      "index": 51,
+      "name": "方位例示",
+      "divider": 0,
+      "bounds": [
+        379,
+        38,
+        435,
+        94
+      ],
+      "channels": [
+        [
+          -1,
+          2281
+        ],
+        [
+          0,
+          2463
+        ],
+        [
+          1,
+          2567
+        ],
+        [
+          2,
+          2724
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "51.png"
+    },
+    {
+      "index": 52,
+      "name": "技能芯片放置栏位",
+      "divider": 0,
+      "bounds": [
+        16,
+        38,
+        72,
+        94
+      ],
+      "channels": [
+        [
+          -1,
+          2281
+        ],
+        [
+          0,
+          2463
+        ],
+        [
+          1,
+          2567
+        ],
+        [
+          2,
+          2724
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "52.png"
+    },
+    {
+      "index": 53,
+      "name": "技能芯片放置未开启形态UI",
+      "divider": 0,
+      "bounds": [
+        16,
+        38,
+        72,
+        94
+      ],
+      "channels": [
+        [
+          -1,
+          1636
+        ],
+        [
+          0,
+          2290
+        ],
+        [
+          1,
+          2388
+        ],
+        [
+          2,
+          2543
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "53.png"
+    },
+    {
+      "index": 54,
+      "name": "芯片技能",
+      "divider": 2,
+      "bounds": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "channels": [
+        [
+          -1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "children": [
+        {
+          "index": 53,
+          "name": "技能芯片放置未开启形态UI",
+          "divider": 0,
+          "bounds": [
+            16,
+            38,
+            72,
+            94
+          ],
+          "channels": [
+            [
+              -1,
+              1636
+            ],
+            [
+              0,
+              2290
+            ],
+            [
+              1,
+              2388
+            ],
+            [
+              2,
+              2543
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "53.png"
+        },
+        {
+          "index": 52,
+          "name": "技能芯片放置栏位",
+          "divider": 0,
+          "bounds": [
+            16,
+            38,
+            72,
+            94
+          ],
+          "channels": [
+            [
+              -1,
+              2281
+            ],
+            [
+              0,
+              2463
+            ],
+            [
+              1,
+              2567
+            ],
+            [
+              2,
+              2724
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "52.png"
+        },
+        {
+          "index": 51,
+          "name": "方位例示",
+          "divider": 0,
+          "bounds": [
+            379,
+            38,
+            435,
+            94
+          ],
+          "channels": [
+            [
+              -1,
+              2281
+            ],
+            [
+              0,
+              2463
+            ],
+            [
+              1,
+              2567
+            ],
+            [
+              2,
+              2724
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "51.png"
+        },
+        {
+          "index": 50,
+          "name": "方位例示2",
+          "divider": 0,
+          "bounds": [
+            282,
+            38,
+            338,
+            94
+          ],
+          "channels": [
+            [
+              -1,
+              2281
+            ],
+            [
+              0,
+              2463
+            ],
+            [
+              1,
+              2567
+            ],
+            [
+              2,
+              2724
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "50.png"
+        },
+        {
+          "index": 49,
+          "name": "方位例示4",
+          "divider": 0,
+          "bounds": [
+            102,
+            38,
+            158,
+            94
+          ],
+          "channels": [
+            [
+              -1,
+              2281
+            ],
+            [
+              0,
+              2463
+            ],
+            [
+              1,
+              2567
+            ],
+            [
+              2,
+              2724
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "49.png"
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "name": "</Layer group>",
+      "divider": 3,
+      "bounds": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "channels": [
+        [
+          -1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0
+    },
+    {
+      "index": 56,
+      "name": "点数UI",
+      "divider": 0,
+      "bounds": [
+        14,
+        196,
+        123,
+        234
+      ],
+      "channels": [
+        [
+          -1,
+          306
+        ],
+        [
+          0,
+          396
+        ],
+        [
+          1,
+          398
+        ],
+        [
+          2,
+          398
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "56.png"
+    },
+    {
+      "index": 57,
+      "name": "点数UI位置提示",
+      "divider": 0,
+      "bounds": [
+        14,
+        196,
+        123,
+        234
+      ],
+      "channels": [
+        [
+          -1,
+          434
+        ],
+        [
+          0,
+          524
+        ],
+        [
+          1,
+          526
+        ],
+        [
+          2,
+          526
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "57.png"
+    },
+    {
+      "index": 58,
+      "name": "负载点数文本位置提示",
+      "divider": 0,
+      "bounds": [
+        21,
+        214,
+        116,
+        233
+      ],
+      "channels": [
+        [
+          -1,
+          142
+        ],
+        [
+          0,
+          78
+        ],
+        [
+          1,
+          78
+        ],
+        [
+          2,
+          78
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "58.png"
+    },
+    {
+      "index": 59,
+      "name": "能量点数文本位置提示",
+      "divider": 0,
+      "bounds": [
+        21,
+        196,
+        116,
+        216
+      ],
+      "channels": [
+        [
+          -1,
+          150
+        ],
+        [
+          0,
+          82
+        ],
+        [
+          1,
+          82
+        ],
+        [
+          2,
+          82
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "59.png"
+    },
+    {
+      "index": 60,
+      "name": "点数UI",
+      "divider": 2,
+      "bounds": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "channels": [
+        [
+          -1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "children": [
+        {
+          "index": 59,
+          "name": "能量点数文本位置提示",
+          "divider": 0,
+          "bounds": [
+            21,
+            196,
+            116,
+            216
+          ],
+          "channels": [
+            [
+              -1,
+              150
+            ],
+            [
+              0,
+              82
+            ],
+            [
+              1,
+              82
+            ],
+            [
+              2,
+              82
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "59.png"
+        },
+        {
+          "index": 58,
+          "name": "负载点数文本位置提示",
+          "divider": 0,
+          "bounds": [
+            21,
+            214,
+            116,
+            233
+          ],
+          "channels": [
+            [
+              -1,
+              142
+            ],
+            [
+              0,
+              78
+            ],
+            [
+              1,
+              78
+            ],
+            [
+              2,
+              78
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "58.png"
+        },
+        {
+          "index": 57,
+          "name": "点数UI位置提示",
+          "divider": 0,
+          "bounds": [
+            14,
+            196,
+            123,
+            234
+          ],
+          "channels": [
+            [
+              -1,
+              434
+            ],
+            [
+              0,
+              524
+            ],
+            [
+              1,
+              526
+            ],
+            [
+              2,
+              526
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "57.png"
+        },
+        {
+          "index": 56,
+          "name": "点数UI",
+          "divider": 0,
+          "bounds": [
+            14,
+            196,
+            123,
+            234
+          ],
+          "channels": [
+            [
+              -1,
+              306
+            ],
+            [
+              0,
+              396
+            ],
+            [
+              1,
+              398
+            ],
+            [
+              2,
+              398
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "56.png"
+        }
+      ]
+    }
+  ],
+  "tree": [
+    {
+      "index": 60,
+      "name": "点数UI",
+      "divider": 2,
+      "bounds": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "channels": [
+        [
+          -1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "children": [
+        {
+          "index": 59,
+          "name": "能量点数文本位置提示",
+          "divider": 0,
+          "bounds": [
+            21,
+            196,
+            116,
+            216
+          ],
+          "channels": [
+            [
+              -1,
+              150
+            ],
+            [
+              0,
+              82
+            ],
+            [
+              1,
+              82
+            ],
+            [
+              2,
+              82
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "59.png"
+        },
+        {
+          "index": 58,
+          "name": "负载点数文本位置提示",
+          "divider": 0,
+          "bounds": [
+            21,
+            214,
+            116,
+            233
+          ],
+          "channels": [
+            [
+              -1,
+              142
+            ],
+            [
+              0,
+              78
+            ],
+            [
+              1,
+              78
+            ],
+            [
+              2,
+              78
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "58.png"
+        },
+        {
+          "index": 57,
+          "name": "点数UI位置提示",
+          "divider": 0,
+          "bounds": [
+            14,
+            196,
+            123,
+            234
+          ],
+          "channels": [
+            [
+              -1,
+              434
+            ],
+            [
+              0,
+              524
+            ],
+            [
+              1,
+              526
+            ],
+            [
+              2,
+              526
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "57.png"
+        },
+        {
+          "index": 56,
+          "name": "点数UI",
+          "divider": 0,
+          "bounds": [
+            14,
+            196,
+            123,
+            234
+          ],
+          "channels": [
+            [
+              -1,
+              306
+            ],
+            [
+              0,
+              396
+            ],
+            [
+              1,
+              398
+            ],
+            [
+              2,
+              398
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "56.png"
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "name": "芯片技能",
+      "divider": 2,
+      "bounds": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "channels": [
+        [
+          -1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "children": [
+        {
+          "index": 53,
+          "name": "技能芯片放置未开启形态UI",
+          "divider": 0,
+          "bounds": [
+            16,
+            38,
+            72,
+            94
+          ],
+          "channels": [
+            [
+              -1,
+              1636
+            ],
+            [
+              0,
+              2290
+            ],
+            [
+              1,
+              2388
+            ],
+            [
+              2,
+              2543
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "53.png"
+        },
+        {
+          "index": 52,
+          "name": "技能芯片放置栏位",
+          "divider": 0,
+          "bounds": [
+            16,
+            38,
+            72,
+            94
+          ],
+          "channels": [
+            [
+              -1,
+              2281
+            ],
+            [
+              0,
+              2463
+            ],
+            [
+              1,
+              2567
+            ],
+            [
+              2,
+              2724
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "52.png"
+        },
+        {
+          "index": 51,
+          "name": "方位例示",
+          "divider": 0,
+          "bounds": [
+            379,
+            38,
+            435,
+            94
+          ],
+          "channels": [
+            [
+              -1,
+              2281
+            ],
+            [
+              0,
+              2463
+            ],
+            [
+              1,
+              2567
+            ],
+            [
+              2,
+              2724
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "51.png"
+        },
+        {
+          "index": 50,
+          "name": "方位例示2",
+          "divider": 0,
+          "bounds": [
+            282,
+            38,
+            338,
+            94
+          ],
+          "channels": [
+            [
+              -1,
+              2281
+            ],
+            [
+              0,
+              2463
+            ],
+            [
+              1,
+              2567
+            ],
+            [
+              2,
+              2724
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "50.png"
+        },
+        {
+          "index": 49,
+          "name": "方位例示4",
+          "divider": 0,
+          "bounds": [
+            102,
+            38,
+            158,
+            94
+          ],
+          "channels": [
+            [
+              -1,
+              2281
+            ],
+            [
+              0,
+              2463
+            ],
+            [
+              1,
+              2567
+            ],
+            [
+              2,
+              2724
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "49.png"
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "name": "芯片技能图标预览位",
+      "divider": 2,
+      "bounds": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "channels": [
+        [
+          -1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "children": [
+        {
+          "index": 46,
+          "name": "技能图标1高亮",
+          "divider": 0,
+          "bounds": [
+            16,
+            122,
+            74,
+            180
+          ],
+          "channels": [
+            [
+              -1,
+              578
+            ],
+            [
+              0,
+              1138
+            ],
+            [
+              1,
+              1120
+            ],
+            [
+              2,
+              1113
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "46.png"
+        },
+        {
+          "index": 45,
+          "name": "技能图标1",
+          "divider": 0,
+          "bounds": [
+            16,
+            122,
+            74,
+            180
+          ],
+          "channels": [
+            [
+              -1,
+              578
+            ],
+            [
+              0,
+              1117
+            ],
+            [
+              1,
+              1115
+            ],
+            [
+              2,
+              1091
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "45.png"
+        },
+        {
+          "index": 44,
+          "name": "技能图标2高亮",
+          "divider": 0,
+          "bounds": [
+            102,
+            122,
+            160,
+            180
+          ],
+          "channels": [
+            [
+              -1,
+              578
+            ],
+            [
+              0,
+              1138
+            ],
+            [
+              1,
+              1120
+            ],
+            [
+              2,
+              1113
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "44.png"
+        },
+        {
+          "index": 43,
+          "name": "技能图标2",
+          "divider": 0,
+          "bounds": [
+            102,
+            122,
+            160,
+            180
+          ],
+          "channels": [
+            [
+              -1,
+              578
+            ],
+            [
+              0,
+              1117
+            ],
+            [
+              1,
+              1115
+            ],
+            [
+              2,
+              1091
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "43.png"
+        },
+        {
+          "index": 42,
+          "name": "技能图标3高亮",
+          "divider": 0,
+          "bounds": [
+            280,
+            122,
+            338,
+            180
+          ],
+          "channels": [
+            [
+              -1,
+              578
+            ],
+            [
+              0,
+              1138
+            ],
+            [
+              1,
+              1120
+            ],
+            [
+              2,
+              1113
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "42.png"
+        },
+        {
+          "index": 41,
+          "name": "技能图标3",
+          "divider": 0,
+          "bounds": [
+            280,
+            122,
+            338,
+            180
+          ],
+          "channels": [
+            [
+              -1,
+              578
+            ],
+            [
+              0,
+              1117
+            ],
+            [
+              1,
+              1115
+            ],
+            [
+              2,
+              1091
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "41.png"
+        },
+        {
+          "index": 40,
+          "name": "技能图标4高亮",
+          "divider": 0,
+          "bounds": [
+            377,
+            122,
+            435,
+            180
+          ],
+          "channels": [
+            [
+              -1,
+              578
+            ],
+            [
+              0,
+              1138
+            ],
+            [
+              1,
+              1120
+            ],
+            [
+              2,
+              1113
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "40.png"
+        },
+        {
+          "index": 39,
+          "name": "技能图标4",
+          "divider": 0,
+          "bounds": [
+            377,
+            122,
+            435,
+            180
+          ],
+          "channels": [
+            [
+              -1,
+              578
+            ],
+            [
+              0,
+              1117
+            ],
+            [
+              1,
+              1115
+            ],
+            [
+              2,
+              1091
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "39.png"
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "name": "车辆装甲放置栏",
+      "divider": 2,
+      "bounds": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "channels": [
+        [
+          -1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "children": [
+        {
+          "index": 36,
+          "name": "后装甲栏高亮",
+          "divider": 0,
+          "bounds": [
+            54,
+            323,
+            108,
+            377
+          ],
+          "channels": [
+            [
+              -1,
+              2659
+            ],
+            [
+              0,
+              2071
+            ],
+            [
+              1,
+              2457
+            ],
+            [
+              2,
+              2457
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "36.png"
+        },
+        {
+          "index": 35,
+          "name": "核心装甲栏高亮",
+          "divider": 0,
+          "bounds": [
+            188,
+            350,
+            242,
+            404
+          ],
+          "channels": [
+            [
+              -1,
+              2659
+            ],
+            [
+              0,
+              2071
+            ],
+            [
+              1,
+              2457
+            ],
+            [
+              2,
+              2457
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "35.png"
+        },
+        {
+          "index": 34,
+          "name": "前装甲栏高亮",
+          "divider": 0,
+          "bounds": [
+            346,
+            199,
+            400,
+            253
+          ],
+          "channels": [
+            [
+              -1,
+              2659
+            ],
+            [
+              0,
+              2071
+            ],
+            [
+              1,
+              2457
+            ],
+            [
+              2,
+              2457
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "34.png"
+        },
+        {
+          "index": 33,
+          "name": "后装甲栏",
+          "divider": 0,
+          "bounds": [
+            54,
+            323,
+            108,
+            377
+          ],
+          "channels": [
+            [
+              -1,
+              2574
+            ],
+            [
+              0,
+              2066
+            ],
+            [
+              1,
+              2181
+            ],
+            [
+              2,
+              2344
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "33.png"
+        },
+        {
+          "index": 32,
+          "name": "核心装甲栏",
+          "divider": 0,
+          "bounds": [
+            188,
+            350,
+            242,
+            404
+          ],
+          "channels": [
+            [
+              -1,
+              2574
+            ],
+            [
+              0,
+              2066
+            ],
+            [
+              1,
+              2181
+            ],
+            [
+              2,
+              2344
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "32.png"
+        },
+        {
+          "index": 31,
+          "name": "前装甲栏",
+          "divider": 0,
+          "bounds": [
+            346,
+            199,
+            400,
+            253
+          ],
+          "channels": [
+            [
+              -1,
+              2574
+            ],
+            [
+              0,
+              2066
+            ],
+            [
+              1,
+              2181
+            ],
+            [
+              2,
+              2344
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "31.png"
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "name": "配件背包栏排列例示",
+      "divider": 1,
+      "bounds": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "channels": [
+        [
+          -1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "children": [
+        {
+          "index": 28,
+          "name": "背包栏高亮",
+          "divider": 0,
+          "bounds": [
+            453,
+            66,
+            509,
+            122
+          ],
+          "channels": [
+            [
+              -1,
+              2453
+            ],
+            [
+              0,
+              2460
+            ],
+            [
+              1,
+              2821
+            ],
+            [
+              2,
+              2821
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "28.png"
+        },
+        {
+          "index": 27,
+          "name": "背包1排1栏",
+          "divider": 0,
+          "bounds": [
+            453,
+            66,
+            509,
+            122
+          ],
+          "channels": [
+            [
+              -1,
+              2281
+            ],
+            [
+              0,
+              2456
+            ],
+            [
+              1,
+              2570
+            ],
+            [
+              2,
+              2724
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "27.png"
+        },
+        {
+          "index": 26,
+          "name": "背包翻页按键位置提示",
+          "divider": 0,
+          "bounds": [
+            451,
+            362,
+            626,
+            401
+          ],
+          "channels": [
+            [
+              -1,
+              236
+            ],
+            [
+              0,
+              344
+            ],
+            [
+              1,
+              344
+            ],
+            [
+              2,
+              236
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "26.png"
+        },
+        {
+          "index": 25,
+          "name": "背包1排2栏",
+          "divider": 0,
+          "bounds": [
+            511,
+            66,
+            567,
+            122
+          ],
+          "channels": [
+            [
+              -1,
+              2281
+            ],
+            [
+              0,
+              2456
+            ],
+            [
+              1,
+              2570
+            ],
+            [
+              2,
+              2724
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "25.png"
+        },
+        {
+          "index": 24,
+          "name": "背包1排3栏",
+          "divider": 0,
+          "bounds": [
+            569,
+            66,
+            625,
+            122
+          ],
+          "channels": [
+            [
+              -1,
+              2281
+            ],
+            [
+              0,
+              2456
+            ],
+            [
+              1,
+              2570
+            ],
+            [
+              2,
+              2724
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "24.png"
+        },
+        {
+          "index": 23,
+          "name": "背包2排1栏",
+          "divider": 0,
+          "bounds": [
+            453,
+            124,
+            509,
+            180
+          ],
+          "channels": [
+            [
+              -1,
+              2281
+            ],
+            [
+              0,
+              2456
+            ],
+            [
+              1,
+              2570
+            ],
+            [
+              2,
+              2724
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "23.png"
+        },
+        {
+          "index": 22,
+          "name": "背包5排3栏",
+          "divider": 0,
+          "bounds": [
+            569,
+            299,
+            625,
+            355
+          ],
+          "channels": [
+            [
+              -1,
+              2281
+            ],
+            [
+              0,
+              2456
+            ],
+            [
+              1,
+              2570
+            ],
+            [
+              2,
+              2724
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "22.png"
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "name": "车辆贴图",
+      "divider": 2,
+      "bounds": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "channels": [
+        [
+          -1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "children": [
+        {
+          "index": 19,
+          "name": "图层 3",
+          "divider": 0,
+          "bounds": [
+            81,
+            250,
+            373,
+            354
+          ],
+          "channels": [
+            [
+              -1,
+              1112
+            ],
+            [
+              0,
+              1458
+            ],
+            [
+              1,
+              1694
+            ],
+            [
+              2,
+              1475
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "19.png"
+        },
+        {
+          "index": 18,
+          "name": "前装甲显示",
+          "divider": 0,
+          "bounds": [
+            274,
+            254,
+            368,
+            365
+          ],
+          "channels": [
+            [
+              -1,
+              1025
+            ],
+            [
+              0,
+              7548
+            ],
+            [
+              1,
+              7444
+            ],
+            [
+              2,
+              7376
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "18.png"
+        },
+        {
+          "index": 17,
+          "name": "核心装甲显示",
+          "divider": 0,
+          "bounds": [
+            185,
+            242,
+            290,
+            365
+          ],
+          "channels": [
+            [
+              -1,
+              1014
+            ],
+            [
+              0,
+              7205
+            ],
+            [
+              1,
+              7087
+            ],
+            [
+              2,
+              7093
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "17.png"
+        },
+        {
+          "index": 16,
+          "name": "后装甲显示",
+          "divider": 0,
+          "bounds": [
+            102,
+            243,
+            183,
+            365
+          ],
+          "channels": [
+            [
+              -1,
+              918
+            ],
+            [
+              0,
+              5954
+            ],
+            [
+              1,
+              5908
+            ],
+            [
+              2,
+              5801
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "16.png"
+        },
+        {
+          "index": 15,
+          "name": "前装甲未显示",
+          "divider": 0,
+          "bounds": [
+            274,
+            254,
+            368,
+            365
+          ],
+          "channels": [
+            [
+              -1,
+              862
+            ],
+            [
+              0,
+              620
+            ],
+            [
+              1,
+              620
+            ],
+            [
+              2,
+              620
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "15.png"
+        },
+        {
+          "index": 14,
+          "name": "核心装甲未显示",
+          "divider": 0,
+          "bounds": [
+            185,
+            242,
+            290,
+            365
+          ],
+          "channels": [
+            [
+              -1,
+              862
+            ],
+            [
+              0,
+              716
+            ],
+            [
+              1,
+              716
+            ],
+            [
+              2,
+              716
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "14.png"
+        },
+        {
+          "index": 13,
+          "name": "后装甲未显示",
+          "divider": 0,
+          "bounds": [
+            102,
+            243,
+            183,
+            365
+          ],
+          "channels": [
+            [
+              -1,
+              880
+            ],
+            [
+              0,
+              490
+            ],
+            [
+              1,
+              490
+            ],
+            [
+              2,
+              490
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "13.png"
+        },
+        {
+          "index": 12,
+          "name": "阴影",
+          "divider": 0,
+          "bounds": [
+            84,
+            361,
+            359,
+            393
+          ],
+          "channels": [
+            [
+              -1,
+              508
+            ],
+            [
+              0,
+              258
+            ],
+            [
+              1,
+              258
+            ],
+            [
+              2,
+              258
+            ]
+          ],
+          "opacity": 153,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "12.png"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "name": "芯核放置栏UI",
+      "divider": 2,
+      "bounds": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "channels": [
+        [
+          -1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "children": [
+        {
+          "index": 9,
+          "name": "芯核放置栏高亮",
+          "divider": 0,
+          "bounds": [
+            186,
+            64,
+            260,
+            152
+          ],
+          "channels": [
+            [
+              -1,
+              1998
+            ],
+            [
+              0,
+              2647
+            ],
+            [
+              1,
+              4618
+            ],
+            [
+              2,
+              4641
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "09.png"
+        },
+        {
+          "index": 8,
+          "name": "芯核放置栏",
+          "divider": 0,
+          "bounds": [
+            186,
+            64,
+            260,
+            152
+          ],
+          "channels": [
+            [
+              -1,
+              1998
+            ],
+            [
+              0,
+              3631
+            ],
+            [
+              1,
+              4241
+            ],
+            [
+              2,
+              4259
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "08.png"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "背包切换按键UI",
+      "divider": 2,
+      "bounds": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "channels": [
+        [
+          -1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "children": [
+        {
+          "index": 5,
+          "name": "装甲背包按键放置栏高亮",
+          "divider": 0,
+          "bounds": [
+            552,
+            32,
+            620,
+            62
+          ],
+          "channels": [
+            [
+              -1,
+              1299
+            ],
+            [
+              0,
+              122
+            ],
+            [
+              1,
+              1573
+            ],
+            [
+              2,
+              1456
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "05.png"
+        },
+        {
+          "index": 4,
+          "name": "装甲背包按键放置栏",
+          "divider": 0,
+          "bounds": [
+            552,
+            32,
+            620,
+            62
+          ],
+          "channels": [
+            [
+              -1,
+              238
+            ],
+            [
+              0,
+              496
+            ],
+            [
+              1,
+              498
+            ],
+            [
+              2,
+              498
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "04.png"
+        },
+        {
+          "index": 3,
+          "name": "芯核及技能芯片背包按键栏高亮",
+          "divider": 0,
+          "bounds": [
+            484,
+            32,
+            552,
+            62
+          ],
+          "channels": [
+            [
+              -1,
+              1299
+            ],
+            [
+              0,
+              122
+            ],
+            [
+              1,
+              1573
+            ],
+            [
+              2,
+              1456
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "03.png"
+        },
+        {
+          "index": 2,
+          "name": "芯核技能芯片背包按键栏",
+          "divider": 0,
+          "bounds": [
+            484,
+            32,
+            552,
+            62
+          ],
+          "channels": [
+            [
+              -1,
+              238
+            ],
+            [
+              0,
+              496
+            ],
+            [
+              1,
+              498
+            ],
+            [
+              2,
+              498
+            ]
+          ],
+          "opacity": 255,
+          "visible": true,
+          "blend": "norm",
+          "masklen": 0,
+          "file": "02.png"
+        }
+      ]
+    },
+    {
+      "index": 0,
+      "name": "包边框架UI",
+      "divider": 0,
+      "bounds": [
+        11,
+        33,
+        629,
+        409
+      ],
+      "channels": [
+        [
+          -1,
+          10026
+        ],
+        [
+          0,
+          10718
+        ],
+        [
+          1,
+          14066
+        ],
+        [
+          2,
+          14066
+        ]
+      ],
+      "opacity": 255,
+      "visible": true,
+      "blend": "norm",
+      "masklen": 0,
+      "file": "00.png"
+    }
+  ]
+}

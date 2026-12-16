@@ -1,0 +1,104 @@
+      private function createVehicleWorkshop() : Sprite
+      {
+         var panel0:Sprite = new Sprite();
+         var i:int = 0;
+         var x0:Number = 0;
+         var slot0:Sprite = null;
+         var vehicle0:Sprite = null;
+         var part0:Sprite = null;
+         // 游戏内容区使用960宽坐标；下方原导航栏保持可点击。
+         panel0.x = 0;
+         panel0.y = 0;
+         this.drawWorkshopFrame(panel0,18,72,602,166);
+         this.drawWorkshopFrame(panel0,18,246,602,232);
+         this.drawWorkshopFrame(panel0,634,40,310,438);
+         this.workshopText(panel0,"车辆改装中心",30,36,350,28,20,0xFFFF00);
+         this.workshopSkillSlots = [];
+         for(i = 0; i < 4; i++)
+         {
+            x0 = [50,178,402,530][i];
+            slot0 = this.workshopSlot(panel0,"skill-slot.png","",x0,84,56,56,"技能芯片槽 " + (i + 1));
+            slot0.name = "skillSlot" + i;
+            this.workshopImage(slot0,"skill-locked.png",0,0,"locked");
+            this.workshopSkillSlots.push(slot0);
+            this.workshopSlot(panel0,"skill-preview" + (i + 1) + ".png","skill-preview" + (i + 1) + "-hover.png",[49,177,401,529][i],166,58,58,"技能预览 " + (i + 1));
+         }
+         this.workshopSlot(panel0,"core.png","core-hover.png",282,110,74,88,"芯核：决定技能槽数量");
+         vehicle0 = new Sprite();
+         vehicle0.x = 105;
+         vehicle0.y = 61;
+         this.workshopImage(vehicle0,"vehicle-shadow.png",84,361);
+         this.workshopArmorParts = [];
+         this.workshopArmorSlots = [];
+         for(i = 0; i < 3; i++)
+         {
+            part0 = new Sprite();
+            this.workshopImage(part0,"armor-" + ["front","core","rear"][i] + ".png",[274,185,102][i],[254,242,243][i],"equipped").visible = false;
+            this.workshopImage(part0,"armor-" + ["front","core","rear"][i] + "-empty.png",[274,185,102][i],[254,242,243][i],"unequipped");
+            vehicle0.addChild(part0);
+            this.workshopArmorParts.push(part0);
+         }
+         // 重新连接槽位与装甲部位，不拉伸PSD里的槽位或车辆图片。
+         panel0.graphics.lineStyle(1,0x00BBE6,0.9);
+         panel0.graphics.moveTo(226,355);
+         panel0.graphics.lineTo(196,355);
+         panel0.graphics.lineTo(159,394);
+         panel0.graphics.moveTo(342,400);
+         panel0.graphics.lineTo(345,420);
+         panel0.graphics.moveTo(423,346);
+         panel0.graphics.lineTo(470,346);
+         panel0.graphics.lineTo(549,324);
+         panel0.addChild(vehicle0);
+         this.workshopArmorSlots.push(this.workshopSlot(panel0,"armor-slot-front.png","armor-slot-front-hover.png",522,270,54,54,""));
+         this.workshopArmorSlots.push(this.workshopSlot(panel0,"armor-slot-core.png","armor-slot-core-hover.png",318,420,54,54,""));
+         this.workshopArmorSlots.push(this.workshopSlot(panel0,"armor-slot-rear.png","armor-slot-rear-hover.png",132,394,54,54,""));
+         this.workshopImage(panel0,"points.png",34,260);
+         this.workshopEnergyText = this.workshopText(panel0,"",41,260,100,20,12,0xE4F6FF);
+         this.workshopLoadText = this.workshopText(panel0,"",41,278,100,19,12,0xE4F6FF);
+         this.workshopText(panel0,"车辆装甲",166,260,180,24,14,0xA6D8EB);
+         this.workshopCoreTab = this.workshopSlot(panel0,"tab-core.png","tab-core-hover.png",644,43,68,30,"芯核与技能芯片背包");
+         this.workshopCoreTab.name = "coreSkill";
+         this.workshopText(this.workshopCoreTab,"芯核·技能",4,7,64,22,12,0xFFFFFF);
+         this.workshopCoreTab.addEventListener(MouseEvent.CLICK,this.workshopTabClick);
+         this.workshopArmorTab = this.workshopSlot(panel0,"tab-armor.png","tab-armor-hover.png",716,43,68,30,"装甲背包");
+         this.workshopArmorTab.name = "armor";
+         this.workshopText(this.workshopArmorTab,"装甲",19,7,48,22,12,0xFFFFFF);
+         this.workshopArmorTab.addEventListener(MouseEvent.CLICK,this.workshopTabClick);
+         this.workshopBagSlots = [];
+         for(i = 0; i < this.WORKSHOP_PAGE_SIZE; i++)
+         {
+            slot0 = this.workshopSlot(panel0,"bag-slot.png","bag-slot-hover.png",644 + i % 5 * 58,84 + int(i / 5) * 60,56,56,"背包栏位");
+            slot0.name = "bagSlot" + i;
+            this.workshopText(slot0,"",4,17,48,35,11,0xE4F6FF).name = "itemLabel";
+            (slot0.getChildByName("itemLabel") as TextField).wordWrap = true;
+            this.workshopBagSlots.push(slot0);
+         }
+         this.workshopText(panel0,"",794,48,140,22,12,0xA6D8EB).name = "bagTitle";
+         this.workshopPageBox = new PageBox();
+         this.workshopPageBox.maxPage = 5;
+         this.workshopPageBox.setTotalPage(10,0,false);
+         this.workshopPageBox.x = 789;
+         this.workshopPageBox.y = 447;
+         panel0.addChild(this.workshopPageBox);
+         this.workshopPageBox.fleshFun = this.workshopPageChanged;
+         this.workshopHintText = this.workshopText(panel0,"",30,480,900,17,12,0xC3EAF5);
+         return panel0;
+      }
+
+      private function drawWorkshopFrame(panel0:Sprite, x0:Number, y0:Number, width0:Number, height0:Number) : void
+      {
+         // 沿用PSD青色切角边框，按新分区直接绘制，避免整图缩放失真。
+         panel0.graphics.lineStyle(3,0x078BA6);
+         panel0.graphics.beginFill(0x061A27,0.98);
+         panel0.graphics.moveTo(x0 + 6,y0);
+         panel0.graphics.lineTo(x0 + width0 - 6,y0);
+         panel0.graphics.lineTo(x0 + width0,y0 + 6);
+         panel0.graphics.lineTo(x0 + width0,y0 + height0 - 6);
+         panel0.graphics.lineTo(x0 + width0 - 6,y0 + height0);
+         panel0.graphics.lineTo(x0 + 6,y0 + height0);
+         panel0.graphics.lineTo(x0,y0 + height0 - 6);
+         panel0.graphics.lineTo(x0,y0 + 6);
+         panel0.graphics.lineTo(x0 + 6,y0);
+         panel0.graphics.endFill();
+      }
+

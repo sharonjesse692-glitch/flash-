@@ -1,0 +1,142 @@
+{
+  "source": "车辆改装中心UI.psd",
+  "source_sha256": "813dd3c28f702aac922a41ec691b85b7d08fc2ecebb4a0cddfe65fa865d0eb4d",
+  "assets": {
+    "frame.png": {
+      "layer": "包边框架UI",
+      "sha256": "102ce7b2f82d72e5e3ad58cd767e627a1ca2f818927bbac31d8860b470de0be1"
+    },
+    "tab-core.png": {
+      "layer": "芯核技能芯片背包按键栏",
+      "sha256": "edc7a0c37bf40c382b375a8f5f4f5a878b081d61b1e74dc0794121d92c2e6153"
+    },
+    "tab-core-hover.png": {
+      "layer": "芯核及技能芯片背包按键栏高亮",
+      "sha256": "e16e92e7501f1ee2f665026c53286899bbc847ccf2ba2384862971ffa9d2dbfa"
+    },
+    "tab-armor.png": {
+      "layer": "装甲背包按键放置栏",
+      "sha256": "edc7a0c37bf40c382b375a8f5f4f5a878b081d61b1e74dc0794121d92c2e6153"
+    },
+    "tab-armor-hover.png": {
+      "layer": "装甲背包按键放置栏高亮",
+      "sha256": "e16e92e7501f1ee2f665026c53286899bbc847ccf2ba2384862971ffa9d2dbfa"
+    },
+    "core.png": {
+      "layer": "芯核放置栏",
+      "sha256": "1f61dc45a9de348ebe40b5e96fa52ac504a3f037b979205485b5150617de79cf"
+    },
+    "core-hover.png": {
+      "layer": "芯核放置栏高亮",
+      "sha256": "65243da74a56397ee8d15e55edf1a97af97554c52c42d96cc8c94afd112ddbc7"
+    },
+    "vehicle-shadow.png": {
+      "layer": "阴影",
+      "sha256": "6ba382ddcf0c8d43314353d4f3a898d1a53e257381cd25f360b4cedbfb52d84c"
+    },
+    "vehicle.png": {
+      "layer": "图层 3",
+      "sha256": "4c9e24bdfb46d662ca7f04f896fe1319e5ece95fd56e33c2af705e3f392d0c57"
+    },
+    "armor-rear.png": {
+      "layer": "后装甲显示",
+      "sha256": "9b52c7ca5eae3321b6571609d098d37ca03f4a2c2befa0c74f38eefa0a3e7f19"
+    },
+    "armor-core.png": {
+      "layer": "核心装甲显示",
+      "sha256": "ca5f2fd57045c09a1a2ef03e590f63706a39cb58743583f878cc2e73b5221080"
+    },
+    "armor-front.png": {
+      "layer": "前装甲显示",
+      "sha256": "dc0095b8b1d252fd344d3601c91ee94a9d3bac43353fce805a393d95acaea437"
+    },
+    "bag-slot.png": {
+      "layer": "背包1排1栏",
+      "sha256": "f59df0feb95bdb204899c1b7fca0b052f31e9a04aefcb9d12deee7e55446231a"
+    },
+    "armor-slot-front.png": {
+      "layer": "前装甲栏",
+      "sha256": "198740702a668bd464cf9fce53c84aeb928f809796f008ea27097163dc3f5178"
+    },
+    "armor-slot-core.png": {
+      "layer": "核心装甲栏",
+      "sha256": "198740702a668bd464cf9fce53c84aeb928f809796f008ea27097163dc3f5178"
+    },
+    "armor-slot-rear.png": {
+      "layer": "后装甲栏",
+      "sha256": "198740702a668bd464cf9fce53c84aeb928f809796f008ea27097163dc3f5178"
+    },
+    "armor-slot-front-hover.png": {
+      "layer": "前装甲栏高亮",
+      "sha256": "076067b244ea8315addff5323503a2ee884a2b26ef2819d2a9cf1f8047f61260"
+    },
+    "armor-slot-core-hover.png": {
+      "layer": "核心装甲栏高亮",
+      "sha256": "076067b244ea8315addff5323503a2ee884a2b26ef2819d2a9cf1f8047f61260"
+    },
+    "armor-slot-rear-hover.png": {
+      "layer": "后装甲栏高亮",
+      "sha256": "076067b244ea8315addff5323503a2ee884a2b26ef2819d2a9cf1f8047f61260"
+    },
+    "skill-preview4.png": {
+      "layer": "技能图标4",
+      "sha256": "efe15c34dd538ea07e63608ac94e3254dfd22183396afa4b567902afdf7d1499"
+    },
+    "skill-preview4-hover.png": {
+      "layer": "技能图标4高亮",
+      "sha256": "94acd020fe5783fa22aa478a9f2200e6e12657bab69467fb632d20c82cac13c6"
+    },
+    "skill-preview3.png": {
+      "layer": "技能图标3",
+      "sha256": "efe15c34dd538ea07e63608ac94e3254dfd22183396afa4b567902afdf7d1499"
+    },
+    "skill-preview3-hover.png": {
+      "layer": "技能图标3高亮",
+      "sha256": "94acd020fe5783fa22aa478a9f2200e6e12657bab69467fb632d20c82cac13c6"
+    },
+    "skill-preview2.png": {
+      "layer": "技能图标2",
+      "sha256": "efe15c34dd538ea07e63608ac94e3254dfd22183396afa4b567902afdf7d1499"
+    },
+    "skill-preview2-hover.png": {
+      "layer": "技能图标2高亮",
+      "sha256": "94acd020fe5783fa22aa478a9f2200e6e12657bab69467fb632d20c82cac13c6"
+    },
+    "skill-preview1.png": {
+      "layer": "技能图标1",
+      "sha256": "efe15c34dd538ea07e63608ac94e3254dfd22183396afa4b567902afdf7d1499"
+    },
+    "skill-preview1-hover.png": {
+      "layer": "技能图标1高亮",
+      "sha256": "94acd020fe5783fa22aa478a9f2200e6e12657bab69467fb632d20c82cac13c6"
+    },
+    "skill-slot.png": {
+      "layer": "技能芯片放置栏位",
+      "sha256": "56ca4c42292205953a7b82a55d66b9f65e18bb00ad1c2e91b2e57b551bd1458b"
+    },
+    "skill-locked.png": {
+      "layer": "技能芯片放置未开启形态UI",
+      "sha256": "d6024943ca32d8287f4b747b099b69d4802b89906e091c90f83de3e8cd410dd0"
+    },
+    "points.png": {
+      "layer": "点数UI",
+      "sha256": "6f55e3caed6f2a484ad9d1754e042145ca394eb1f0dd50d9dd1a8a21db7b9377"
+    },
+    "armor-front-empty.png": {
+      "layer": "前装甲未显示",
+      "sha256": "dd80aeca1701ca2858f3c3b0f9529333fabf3de494a008c78dab5a894edda631"
+    },
+    "armor-core-empty.png": {
+      "layer": "核心装甲未显示",
+      "sha256": "5f126cdf8e2f86f2a84d3d1bb602a1f590c69969b34008ea2549d90f6cb5ff7f"
+    },
+    "armor-rear-empty.png": {
+      "layer": "后装甲未显示",
+      "sha256": "fe8c9cec82dd690ccfd6c9e743dd7f424e85e873bf95aa6cfb5673364956d9b1"
+    },
+    "bag-slot-hover.png": {
+      "layer": "背包栏高亮",
+      "sha256": "585938a43b1f5ae8709484f9a55f89e7f10d972bfe015348181711acc21a74bc"
+    }
+  }
+}

@@ -1,0 +1,1 @@
+输入为 backups/navigation-reset-before-20261026/swf/newui1130.swf，输出为 swf/newui1130.swf。使用 Java 17 与项目上级 ffdec-runtime/ffdec.jar 运行 PatchNavigationText.java，传入输入、输出两个路径。工具仅修改 841/844 文字和对应字体缺失字形；更新资源清单中的 SHA256 后通过根目录构建.bat 构建。

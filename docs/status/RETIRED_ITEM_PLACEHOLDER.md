@@ -1,0 +1,15 @@
+# 弃置物品共用占位图片（2026-11-02）
+
+输入图片：C:/Users/a lon/Documents/Codex/弃置内容占位符图片.png，27×26像素；原文件不修改，复制到assets/ui/retired-placeholder/placeholder.png作为可追溯输入。
+
+范围为17项旧属性芯片及5项旧芯片袋，共22项定义。BinaryData19的iconImgLabel/imgLabel统一为itemsUI/blue_chip。为兼容原有动态类，复用blue_chip的符号ID377作为共享占位符入口，其20帧均显示同一PNG形状；底层只有新增Shape831与Bitmap832两项依赖，Bitmap仅一份。原类是无额外动作的MovieClip，保留原帧数避免旧UI按品质切帧出现空图。
+
+修改ItemsDefine，使旧芯片/芯片袋定义统一到该资源；修改GoodsItemsData的创建与旧存档载入路径，旧物品显示引用同步归一。不修改ID、数量和存档文件，不启用旧芯片效果，不清理旧获取途径。晶体40项图像、怀旧武器和其他有效物品图片保持原配置。
+
+修改后底层SWF放在规范路径swf/ui/items1060.swf，构建复制到build/swf/ui/items1060.swf。根目录swf/items1060.swf历史回退文件恢复原内容；当前资源清单按已有目标路径swf/ui/items1060.swf登记，保持资源计划177项。工具源码：config/build/resource-overrides/retired-placeholder/PatchRetiredPlaceholder.java。修改前备份backups/retired-placeholder-before-20261102。
+
+旧的其他芯片图片定义暂未物理删除，以免破坏潜在兼容引用；因此本轮是统一可用图像引用，不承诺SWF体积或总内存降低。每个显示对象仍有自身的MovieClip实例，但共享同一嵌入位图，不各自嵌入一张PNG。
+
+按用户约定仅构建及静态资源核验，不自动启动游戏或服务。实际背包、商城、旧存档物品及切换品质帧显示需要用户手动确认。
+
+最终构建成功（168项脚本、8项BinaryData、177项运行资源）。最终SWF导出ItemsDefine/GoodsItemsData和BinaryData19，8项核验通过；其他物品含40项晶体配置保持原值。共享符号递归依赖仅Shape831与Bitmap832，已核对唯一位图及27×26可见像素与用户PNG一致（完全透明像素的隐藏RGB允许被SWF清零）。game.swf SHA256：0176db038f17dfda9327788e5f2fac0cc42f494d2c7c3501683cf6f4779ff1c3；items1060.swf SHA256：19d2255f5bb5a689986ae4bbbc646c9815c19a73744d19c51c4b58d2ea61de11。未进行运行时内存测量或游戏内实测。

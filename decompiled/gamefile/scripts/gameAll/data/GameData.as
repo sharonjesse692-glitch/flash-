@@ -1,0 +1,1674 @@
+package gameAll.data
+{
+   import body.hero.CarDefine;
+   import data.TextWay;
+   import flash.utils.ByteArray;
+   import flash.utils.getTimer;
+   import gameAll.data.challenge.ChallengeTaskData;
+   import gameAll.data.collect.CollectTaskData;
+   import gameAll.data.collect.WeekTaskData;
+   import gameAll.data.level.NewLevelData;
+   import gameAll.data.level.OnePackData;
+   import gameAll.data.weekExtra.WeekExtraData;
+   import gameAll.high.HighArena_ExtraData;
+   import gameAll.high.HighArms_ExtraData;
+   import gameAll.high.HighDps_ExtraData;
+   import gameAll.high.HighLife_ExtraData;
+   import gameAll.honor.HonorData;
+   import gameAll.vip.VipData;
+   import goods.GoodsDefine;
+   import unit4399.PreventCF;
+   
+   public class GameData
+   {
+      
+      public static var diffName:Array = ["普通","噩梦","地狱","炼狱"];
+      
+      public static var packName:Array = ["p1","p2"];
+      
+      public static var packCnName:Array = ["自由之心","月球危机"];
+      
+      public static var MAX_LEVEL:int = 149;
+      
+      public var username:String = "";
+      
+      public var uid:int = 0;
+      
+      public var nowSaveIndex:int = 2;
+      
+      public var pcf:PreventCF = PreventCF.getInstance();
+      
+      public var baseLifeVar:* = 0.2;
+      
+      public var vv:Number = 3.123;
+      
+      private var _baseLife:Number = 200;
+      
+      private var _carLife:Number = 0;
+      
+      private var _foreverLife:Number = 0;
+      
+      private var _nowLife:String = "200";
+      
+      public var baseDefence:Number = 200;
+      
+      private var _carDefence:Number = 0;
+      
+      public var carDefenceType:String = "mixed";
+      
+      private var _foreverDefence:Number = 0;
+      
+      private var _level:String = "0";
+      
+      private var _level2:int = 0;
+      
+      public var _maxExp:Number = 0;
+      
+      public var nowGetExp:Number = 0;
+      
+      public var nowGCoin:Number = 0;
+      
+      public var nowScore:int = 0;
+      
+      public var gameTime:Number = 0;
+      
+      public var nowAchieve:int = 0;
+      
+      public var nowKillNum:int = 0;
+      
+      public var nowHurtNum:int = 0;
+      
+      public var nowArmsIndex:int = 0;
+      
+      public var nowArmsData:ArmsItemsData;
+      
+      public var nowCarLabel:String = "beetle";
+      
+      public var subCarLabel:String = "subCar_blue";
+      
+      private var _nowExp:String = "0";
+      
+      public var _achieve:String = "100";
+      
+      public var _maxAchieve:int = 0;
+      
+      public var allAchieve:int = 0;
+      
+      private var _GCoin:String = "";
+      
+      private var _GCoin2:Number = 0;
+      
+      private var _MCoin:String = "";
+      
+      private var _MCoin2:Number = 0;
+      
+      public var _score:String = "";
+      
+      public var bulletNum:int = 1;
+      
+      public var hitBulletNum:int = 0;
+      
+      public var playerRank:String = "新兵";
+      
+      public var _rankLevel:int = 0;
+      
+      public var maxRankLevel:int = 29;
+
+      public var achieveCurveVersion:int = 2;
+      
+      public var playerName:String = "4399小战士";
+      
+      public var headLabel:String = "s1";
+      
+      public var unlockedHeads:Array = ["s1","s2","s3"];
+      
+      public var tutorial:int = 0;
+      
+      public var skillLevel:Array = [0,0,0];
+      
+      public var nowSkillNum:Array = [0,0,0];
+      
+      public var levelsLock:Array = [1,0,0,0,0];
+      
+      public var levelsMax:int = 30;
+      
+      public var nowDifficult:int = 0;
+      
+      public var nowGameLevel:int = 0;
+      
+      public var nowGameEnemyLevel:int = 0;
+      
+      public var playerData:PlayerData = new PlayerData();
+      
+      public var rankAdd:randAddData = new randAddData();
+      
+      public var armsItems:ArmsItemsDataGroup = new ArmsItemsDataGroup();
+      
+      public var subItems:ArmsItemsDataGroup = new ArmsItemsDataGroup();
+      
+      public var carItems:CarItemsDataGroup = new CarItemsDataGroup();
+      
+      public var materialsItems:GoodsItemsDataGroup = new GoodsItemsDataGroup();
+      
+      public var propsItems:GoodsItemsDataGroup = new GoodsItemsDataGroup();
+      
+      public var taskData:TaskData = new TaskData();
+      
+      public var challengeTaskData:ChallengeTaskData = new ChallengeTaskData();
+      
+      public var collectTaskData:CollectTaskData = new CollectTaskData();
+      
+      public var weekTaskData:WeekTaskData = new WeekTaskData();
+      
+      public var giftData:GiftData = new GiftData();
+      
+      public var extraData:ExtraData = new ExtraData();
+      
+      public var weekExtraData:WeekExtraData = new WeekExtraData();
+      
+      public var specialExtraData:SpecialExtraData = new SpecialExtraData();
+      
+      public var honorData:HonorData = new HonorData();
+      
+      public var vipData:VipData = new VipData();
+      
+      public var growVip:Boolean = false;
+      
+      public var dailySignData:DailySignData = new DailySignData();
+      
+      public var isZuobi:Boolean = false;
+      
+      public var zuobiStr:String = "";
+      
+      public var testRankZuobiB:Boolean = true;
+      
+      public var backstageMCoin:int = 0;
+      
+      public var totalEarnedMCoin:Number = 0;
+      
+      public var modInfiniteEnergy:Boolean = false;
+      
+      public var modGod:Boolean = false;
+      
+      public var modOneHit:Boolean = false;
+      
+      public var modUnlockAll:Boolean = false;
+      
+
+      private static var rewarded:flash.utils.Dictionary = new flash.utils.Dictionary(true);
+      public static var description:String = "测试芯核：攻击+90000，耐久+90000，防御+90000，射击+200%，控制+200%，体能+200%，防御+200%；负载点数99，能量点数99，技能槽4个";
+      public static function onBossDefeated(body0:*) : void
+      {
+         if(Game.LG.state != "normal" || rewarded[body0]) return;
+         if(body0.type != "boss" && !body0.define.isBossB) return;
+         if(["1-1-1","1-1-2","1-1-3","1-1-4","1-1-5"].indexOf(Game.LG.level.id) < 0) return;
+         rewarded[body0] = true;
+         Game.itemsGroup.addItemsBody_byLabel("undecoded_test_core",body0.MX,body0.MY);
+      }
+   
+      public var lieutenantUnlocked:Boolean = false;
+      public var lieutenantDeploy:Boolean = false;
+      public var lieutenantCar:CarItemsDataGroup = new CarItemsDataGroup();
+      public var lieutenantMain:ArmsItemsDataGroup = new ArmsItemsDataGroup();
+      public var lieutenantSub:ArmsItemsDataGroup = new ArmsItemsDataGroup();
+      public static var projectionDefinitions:Array=[{id:"projection_thunder_chip",name:"投影X雷霆",unit:"LoadKing2",label:"stand",mul:5,skill:"雷电降临"},{id:"projection_bull_chip",name:"投影X钢铁暴牛兽",unit:"xiniu",label:"shoot1",mul:2,skill:"冲撞"},{id:"projection_funnel_chip",name:"投影X高达浮游炮",unit:"GundamFunnel",label:"missile",mul:1,skill:"浮游炮"},{id:"projection_dark_chip",name:"投影X黑暗之刃",unit:"DarkTemplar",label:"shoot14",mul:4.5,skill:"隐刀绝招"},{id:"projection_judge_chip",name:"投影X判决者",unit:"Intercessor",label:"shoot_4",mul:0.75,skill:"超级激光"},{id:"projection_sula_chip",name:"投影X激光战神苏拉",unit:"Sula",label:"shoot2",mul:12,skill:"激光柱"}];
+      public var projectionCounts:Array=[0,0,0,0,0,0];
+      public var projectionSlots:Array=[-1,-1,-1,-1];
+      public var thunderChipCount:int = 0;
+      public var thunderChipSlot:int = -1;
+      public static var armorNames:Array=["分段装甲","复合装甲","反应装甲","棱角装甲","能量装甲","栅格装甲"];
+      public var armorCounts:Array=[0,0,0,0,0,0];
+      public var armorSlots:Array=[-1,-1,-1];
+      public var testCoreCount:int = 0;
+      public var testCoreEquipped:Boolean = false;
+      public var modCraftFree:Boolean = false;
+      
+      public var modNoExtraCooldown:Boolean = false;
+      
+      public var modNoTaskCooldown:Boolean = false;
+      
+      public var modAllLevelsPassed:Boolean = false;
+      
+      public var autoCollectLifePer:Boolean = true;
+
+      public var disableAutoCollectLifePer:Boolean = true;
+
+      public var autoSellWhiteChip:Boolean = false;
+
+      public var autoSellGreenChip:Boolean = false;
+
+      public var autoSellBlueChip:Boolean = false;
+
+      public var autoSellYellowChip:Boolean = false;
+
+      public var autoSellOrangeChip:Boolean = false;
+
+      public var autoSellWhiteCar:Boolean = false;
+
+      public var autoSellBlueCar:Boolean = false;
+
+      public var autoSellYellowCar:Boolean = false;
+
+      public var autoSellOrangeCar:Boolean = false;
+
+      public var autoSellGreenCar:Boolean = false;
+
+      public var autoRestartLevel:Boolean = false;
+
+      public var autoNextLevel:Boolean = false;
+      
+      public var knowingData:KnowingData = new KnowingData();
+      
+      public var ghostData:GhostData = new GhostData();
+      
+      public var groupData:GroupData = new GroupData();
+      
+      public var livenessData:LivenessData = new LivenessData();
+      
+      public var arenaData:ArenaData = new ArenaData();
+      
+      public var passData:PassScore = new PassScore();
+      
+      public var newLevelData:NewLevelData = new NewLevelData();
+      
+      public var offlineUnion:Object = null;
+      
+      public var saveDataVersion:String = "1.003";
+      
+      public var lifeRateB:Boolean = true;
+      
+      public var lifeRateB2:Boolean = true;
+      
+      public var itemsAdd:AllAdditionalData = new AllAdditionalData();
+      
+      public var newGiftNumber:Number = 1.3;
+      
+      public var NOW_GIFT_NUMBER:Number = 1.6;
+      
+      public var isVipLevelB:Boolean = false;
+      
+      public var aideEnabled:Boolean = false;
+
+      public var vipAideAutoB:Boolean = false;
+      
+      public var isNationalDay:Boolean = true;
+      
+      public var lastExchangeData:String = "0_0|0,0|0,0|0,0|0,0|0,0|0";
+      
+      public function GameData()
+      {
+         super();
+         this.maxAchieve = 0;
+         this.maxExp = 0;
+         this.armsItems.equMaxNum = 6; this.subItems.equMaxNum = 6;
+         this.lieutenantMain.equMaxNum=2; this.lieutenantSub.equMaxNum=2;
+         this.lieutenantMain.armsState=["","","lock","lock","lock","lock","lock","lock"];
+         this.lieutenantSub.armsState=["","","lock","lock","lock","lock","lock","lock"];
+         this.materialsItems.bagMaxNum = 126;
+         this.propsItems.bagMaxNum = 144;
+      }
+      
+      public static function getDiffName(diff0:int) : String
+      {
+         return diffName[diff0];
+      }
+      
+      public static function getPackName(name0:String) : String
+      {
+         var index0:int = packName.indexOf(name0);
+         return packCnName[index0];
+      }
+      
+      public function gamingInit() : *
+      {
+         this.nowGetExp = 0;
+         this.nowGCoin = 0;
+         this.nowScore = 0;
+         this.gameTime = 0;
+         this.nowAchieve = 0;
+         this.nowKillNum = 0;
+         this.bulletNum = 0;
+         this.hitBulletNum = 0;
+         this.nowHurtNum = 0;
+      }
+      
+      public function getNowGoodsDefine() : GoodsDefine
+      {
+         var gd0:GoodsDefine = new GoodsDefine();
+         gd0.price = this.GCoin;
+         gd0.Mprice = this.MCoin;
+         gd0.Xprice = this.materialsItems.getNumByBase("superalloy_X");
+         gd0.Yprice = this.materialsItems.getNumByBase("superalloy_Y");
+         gd0.Zprice = this.materialsItems.getNumByBase("superalloy_Z");
+         gd0.Jprice = this.propsItems.getNumByBase("justice_badge");
+         return gd0;
+      }
+      
+      public function delNowGoodsDefine(d0:GoodsDefine) : *
+      {
+         this.addCoin(-d0.price);
+         this.materialsItems.useItemsNum("superalloy_X",d0.Xprice);
+         this.materialsItems.useItemsNum("superalloy_Y",d0.Yprice);
+         this.materialsItems.useItemsNum("superalloy_Z",d0.Zprice);
+         this.propsItems.useItemsNum("justice_badge",d0.Jprice);
+         if(d0.isZuobi())
+         {
+            Game.uiGroup.zuobile("价格修改了！");
+            Game.uiGroup.saveDataNoUI();
+         }
+      }
+      
+      public function use_GCoin_card() : *
+      {
+         var name0:String = null;
+         var gd0:GoodsItemsData = null;
+         var i:int = 0;
+         while(i < 4)
+         {
+            name0 = "GCoin_card_" + (i + 1);
+            gd0 = this.propsItems.getItemsByName(name0);
+            if(gd0 is GoodsItemsData)
+            {
+               Game.IC.useItems(gd0,this.propsItems,true);
+            }
+            i++;
+         }
+      }
+      
+      public function inData_byObj(obj:Object, fleshB:Boolean = false) : *
+      {
+         var n:* = undefined;
+         var v00:Number = Number(NaN);
+         var v01:Number = Number(NaN);
+         var m:* = undefined;
+         var pro0:String = null;
+         var name2:String = null;
+         var tt:int = 0;
+         var loadedAchieveCurveVersion:int = obj.hasOwnProperty("achieveCurveVersion") ? int(obj.achieveCurveVersion) : 1;
+         var pro_arr:Array = ["tutorial","levelsLock","nowSkillNum","foreverLife","nowLife","baseDefence","foreverDefence","level","nowArmsIndex","nowExp","achieve","allAchieve","GCoin","MCoin","score","playerRank","playerName","rankLevel","headLabel","unlockedHeads","lastExchangeData","growVip"];
+         for(n in pro_arr)
+         {
+            pro0 = pro_arr[n];
+            this[pro0] = obj[pro0];
+         }
+         if(loadedAchieveCurveVersion < 2)
+         {
+            this.migrateAchieveCurveV2();
+         }
+         this.achieveCurveVersion = 2;
+         this.nowDifficult = 0;
+         this.nowGameLevel = 0;
+         v00 = Number(this.saveDataVersion.split(" ")[0]);
+         v01 = Number(Game.versionNumber.split(" ")[0]);
+         if(v00 > v01)
+         {
+            Game.uiGroup.checkTip.showCheck2("当前存档版本和游戏版本不符，\n有可能会导致无法读取存档的问题。",2);
+         }
+         this.GCoin2 = obj.hasOwnProperty("GCoin2") ? obj.GCoin2 : this.GCoin;
+         this.MCoin2 = obj.hasOwnProperty("MCoin2") ? obj.MCoin2 : this.MCoin;
+         this.level2 = obj.hasOwnProperty("level2") ? obj.level2 : this.level;
+         this.modInfiniteEnergy = obj.hasOwnProperty("modInfiniteEnergy") ? Boolean(obj.modInfiniteEnergy) : false;
+         this.modGod = obj.hasOwnProperty("modGod") ? Boolean(obj.modGod) : false;
+         this.modOneHit = obj.hasOwnProperty("modOneHit") ? Boolean(obj.modOneHit) : false;
+         this.modUnlockAll = obj.hasOwnProperty("modUnlockAll") ? Boolean(obj.modUnlockAll) : false;
+         this.lieutenantUnlocked = obj.hasOwnProperty("lieutenantUnlocked") && Boolean(obj.lieutenantUnlocked);
+         this.lieutenantDeploy = this.lieutenantUnlocked && obj.hasOwnProperty("lieutenantDeploy") && Boolean(obj.lieutenantDeploy);
+         this.lieutenantCar = new CarItemsDataGroup();
+         if(obj.hasOwnProperty("lieutenantCar")) this.lieutenantCar.inData_byObj(obj.lieutenantCar);
+         this.lieutenantCar.equMaxNum=1;
+         this.lieutenantMain = new ArmsItemsDataGroup();
+         this.lieutenantSub = new ArmsItemsDataGroup();
+         if(obj.hasOwnProperty("lieutenantMain")) this.lieutenantMain.inData_byObj(obj.lieutenantMain);
+         if(obj.hasOwnProperty("lieutenantSub")) this.lieutenantSub.inData_byObj(obj.lieutenantSub);
+         this.lieutenantMain.equMaxNum = 2; this.lieutenantSub.equMaxNum = 2;
+         this.lieutenantMain.armsState = ["","","lock","lock","lock","lock","lock","lock"];
+         this.lieutenantSub.armsState = ["","","lock","lock","lock","lock","lock","lock"];
+         this.armorCounts=[0,0,0,0,0,0]; this.armorSlots=[-1,-1,-1];
+         var armorUsed0:Array=[0,0,0,0,0,0];
+         for(var armorI0:int=0;armorI0<6;armorI0++) if(obj.hasOwnProperty("armorCounts") && obj.armorCounts is Array) this.armorCounts[armorI0]=Math.max(0,Math.min(300,int(obj.armorCounts[armorI0])));
+         for(var armorS0:int=0;armorS0<3;armorS0++)
+         {
+            var armorType0:int=obj.hasOwnProperty("armorSlots") && obj.armorSlots is Array && obj.armorSlots.length>armorS0 ? int(obj.armorSlots[armorS0]) : -1;
+            if(armorType0>=0 && armorType0<6 && armorUsed0[armorType0]<this.armorCounts[armorType0]) { this.armorSlots[armorS0]=armorType0; armorUsed0[armorType0]++; }
+         }
+         this.thunderChipCount = obj.hasOwnProperty("thunderChipCount") ? Math.max(0,Math.min(300,int(obj.thunderChipCount))) : 0;
+         this.thunderChipSlot = this.thunderChipCount > 0 && obj.hasOwnProperty("thunderChipSlot") && int(obj.thunderChipSlot) >= 2 && int(obj.thunderChipSlot) <= 3 ? int(obj.thunderChipSlot) : -1;
+         this.testCoreCount = obj.hasOwnProperty("testCoreCount") ? Math.max(0,int(obj.testCoreCount)) : 0;
+         this.testCoreEquipped = this.testCoreCount > 0 && obj.hasOwnProperty("testCoreEquipped") && Boolean(obj.testCoreEquipped);
+         this.projectionCounts=[0,0,0,0,0,0]; this.projectionSlots=[-1,-1,-1,-1];
+         var projectionUsed0:Array=[0,0,0,0,0,0];
+         for(var pi0:int=0;pi0<6;pi0++) this.projectionCounts[pi0]=obj.hasOwnProperty("projectionCounts") && obj.projectionCounts != null ? Math.max(0,Math.min(300,int(obj.projectionCounts[pi0]))) : (pi0 == 0 ? this.thunderChipCount : 0);
+         for(var ps0:int=0;ps0<4;ps0++)
+         {
+            var skill0:int=obj.hasOwnProperty("projectionSlots") && obj.projectionSlots != null ? int(obj.projectionSlots[ps0]) : (ps0 == this.thunderChipSlot ? 0 : -1);
+            if(this.testCoreEquipped && skill0>=0 && skill0<6 && projectionUsed0[skill0]<this.projectionCounts[skill0]) { this.projectionSlots[ps0]=skill0; projectionUsed0[skill0]++; }
+         }
+
+         this.modCraftFree = obj.hasOwnProperty("modCraftFree") ? Boolean(obj.modCraftFree) : false;
+         this.modNoExtraCooldown = obj.hasOwnProperty("modNoExtraCooldown") ? Boolean(obj.modNoExtraCooldown) : false;
+         this.modNoTaskCooldown = obj.hasOwnProperty("modNoTaskCooldown") ? Boolean(obj.modNoTaskCooldown) : false;
+         this.autoCollectLifePer = obj.hasOwnProperty("autoCollectLifePer") ? Boolean(obj.autoCollectLifePer) : true;
+         this.disableAutoCollectLifePer = obj.hasOwnProperty("disableAutoCollectLifePer") ? Boolean(obj.disableAutoCollectLifePer) : true;
+         this.autoSellWhiteChip = obj.hasOwnProperty("autoSellWhiteChip") ? Boolean(obj.autoSellWhiteChip) : false;
+         this.autoSellGreenChip = obj.hasOwnProperty("autoSellGreenChip") ? Boolean(obj.autoSellGreenChip) : false;
+         this.autoSellBlueChip = obj.hasOwnProperty("autoSellBlueChip") ? Boolean(obj.autoSellBlueChip) : false;
+         this.autoSellYellowChip = obj.hasOwnProperty("autoSellYellowChip") ? Boolean(obj.autoSellYellowChip) : false;
+         this.autoSellOrangeChip = obj.hasOwnProperty("autoSellOrangeChip") ? Boolean(obj.autoSellOrangeChip) : false;
+         this.autoSellWhiteCar = obj.hasOwnProperty("autoSellWhiteCar") ? Boolean(obj.autoSellWhiteCar) : false;
+         this.autoSellBlueCar = obj.hasOwnProperty("autoSellBlueCar") ? Boolean(obj.autoSellBlueCar) : false;
+         this.autoSellYellowCar = obj.hasOwnProperty("autoSellYellowCar") ? Boolean(obj.autoSellYellowCar) : false;
+         this.autoSellOrangeCar = obj.hasOwnProperty("autoSellOrangeCar") ? Boolean(obj.autoSellOrangeCar) : false;
+         this.autoSellGreenCar = obj.hasOwnProperty("autoSellGreenCar") ? Boolean(obj.autoSellGreenCar) : false;
+         this.autoRestartLevel = obj.hasOwnProperty("autoRestartLevel") ? Boolean(obj.autoRestartLevel) : false;
+         this.autoNextLevel = obj.hasOwnProperty("autoNextLevel") ? Boolean(obj.autoNextLevel) : false;
+         if(this.autoRestartLevel && this.autoNextLevel)
+         {
+            this.autoNextLevel = false;
+         }
+         this.modAllLevelsPassed = obj.hasOwnProperty("modAllLevelsPassed") ? Boolean(obj.modAllLevelsPassed) : false;
+         this.vipAideAutoB = obj.hasOwnProperty("vipAideAutoB") ? Boolean(obj.vipAideAutoB) : false;
+         this.isZuobi = false;
+         this.zuobiStr = "";
+         if(obj.hasOwnProperty("offlineUnion") && obj.offlineUnion != null)
+         {
+            this.offlineUnion = obj.offlineUnion;
+         }
+         else
+         {
+            this.offlineUnion = null;
+         }
+         if(!obj.hasOwnProperty("testRankZuobiB"))
+         {
+            this.testRankZuobiB = true;
+         }
+         else
+         {
+            this.testRankZuobiB = obj.testRankZuobiB;
+         }
+         if(!obj.hasOwnProperty("subCarLabel"))
+         {
+            this.subCarLabel = "subCar_blue";
+         }
+         else
+         {
+            this.subCarLabel = obj.subCarLabel;
+            if(this.subCarLabel.indexOf("subCar_") == -1)
+            {
+               this.subCarLabel = "subCar_blue";
+            }
+         }
+         if(!obj.hasOwnProperty("saveDataVersion"))
+         {
+            this.saveDataVersion = "1.003";
+         }
+         else
+         {
+            this.saveDataVersion = obj.saveDataVersion;
+         }
+         if(!obj.hasOwnProperty("newGiftNumber"))
+         {
+            this.newGiftNumber = 1.3;
+         }
+         else
+         {
+            this.newGiftNumber = obj.newGiftNumber;
+         }
+         var newData_arr0:Array = ["passData","dailySignData","vipData","honorData","weekTaskData","collectTaskData","arenaData","livenessData","specialExtraData","weekExtraData","groupData","ghostData","knowingData","challengeTaskData","extraData","giftData","taskData"];
+         newData_arr0 = newData_arr0.reverse();
+         newData_arr0 = newData_arr0.concat([]);
+         for(m in newData_arr0)
+         {
+            name2 = newData_arr0[m];
+            if(obj.hasOwnProperty(name2))
+            {
+               this[name2].inData_byObj(obj[name2]);
+            }
+            else
+            {
+               this[name2].init();
+            }
+         }
+         if(!obj.hasOwnProperty("backstageMCoin"))
+         {
+            this.backstageMCoin = 0;
+         }
+         else
+         {
+            this.backstageMCoin = obj.backstageMCoin;
+         }
+         if(obj.hasOwnProperty("totalEarnedMCoin"))
+         {
+            this.totalEarnedMCoin = Number(obj.totalEarnedMCoin);
+         }
+         else
+         {
+            this.totalEarnedMCoin = this.MCoin;
+         }
+         if(isNaN(this.totalEarnedMCoin) || this.totalEarnedMCoin < 0)
+         {
+            this.totalEarnedMCoin = 0;
+         }
+         this.challengeTaskData.fleshByTaskDefine();
+         this.collectTaskData.fleshByTaskDefine();
+         this.weekTaskData.fleshByTaskDefine();
+         if(obj.hasOwnProperty("newLevelData"))
+         {
+            this.newLevelData.inData_byObj(obj.newLevelData);
+         }
+         else
+         {
+            this.newLevelData.init();
+            this.newLevelData.switchData(this.levelsLock,this.knowingData.levelsLock,this.ghostData.levelsLock,this.passData.OBJ);
+         }
+         this.armsItems.inData_byObj(obj.armsItems);
+         this.subItems.inData_byObj(obj.subItems);
+         this.carItems.inData_byObj(obj.carItems);
+         this.materialsItems.inData_byObj(obj.materialsItems);
+         if(this.materialsItems.bagMaxNum < 126)
+         {
+            this.materialsItems.bagMaxNum = 126;
+         }
+         this.propsItems.inData_byObj(obj.propsItems);
+         if(this.propsItems.bagMaxNum < 144)
+         {
+            this.propsItems.bagMaxNum = 144;
+         }
+         this.migrateClaimedLevelGiftWeapons();
+         this.playerData.inData_byObj(obj.playerData);
+         if(this.modCraftFree)
+         {
+            this.completeModCraftResearch();
+         }
+         this.rankAdd.inData_byObj(obj.rankAdd);
+         if(fleshB)
+         {
+            tt = getTimer();
+            this.armsItems.fleshData();
+            this.subItems.fleshData();
+            this.ensureCompanionWeaponData();
+         }
+         this.fleshExp_Achieve();
+         this.nowArmsData = this.armsItems.equArr[this.nowArmsIndex];
+         this.fleshAdd_byItems();
+         if(Boolean(this.armsItems.getItemsByBase("cutter_gold",false)))
+         {
+            this.armsItems.delItemByBaseLabel("cutter_gold",false);
+            if(this.checkArms_byIDArr(["cutter_gold_lv1"]) != "")
+            {
+               return;
+            }
+            this.subItems.addItems("cutter_gold_lv1",true);
+         }
+      }
+
+      private function completeModCraftResearch() : void
+      {
+         var n:* = undefined;
+         var skill0:* = undefined;
+         for(n = 0; n < this.armsItems.equMaxNum; n++)
+         {
+            this.armsItems.unlockSite(int(n));
+         }
+         for(n = 0; n < this.subItems.equMaxNum; n++)
+         {
+            this.subItems.unlockSite(int(n));
+         }
+         for each(skill0 in Game.defineGroup.skill.arr)
+         {
+            // The anti-gravity device is a normal player upgrade. The crafting
+            // modifier must not change its saved level.
+            if(skill0.name != "jump")
+            {
+               this.playerData.setSkillLevel(skill0.name,skill0.maxLevel);
+            }
+         }
+      }
+
+      private function migrateClaimedLevelGiftWeapons() : *
+      {
+         return; // 不再通过旧等级礼包记录迁移或补发奖励。
+      }
+      
+      public function testAddArmsItems() : *
+      {
+         this.level = 0;
+         this.GCoin = 500000;
+         this.GCoin2 = 500000;
+         this.nowExp = 0;
+         this.achieve = 0;
+         this.score = 0;
+         this.baseLife = 200;
+         this.carLife = 0;
+         this.foreverLife = 0;
+         this.nowLife = 0;
+         this.carDefence = 0;
+         this.rankLevel = 0;
+         this.arenaData.nowRank = 9999;
+         this.subCarLabel = "subCar_blue";
+         this.nowDifficult = 0;
+         this.lastExchangeData = "0_0|0,0|0,0|0,0|0,0|0,0|0";
+         this.itemsAdd.clearData();
+         var n:int = 0;
+         while(n < 1)
+         {
+            this.armsItems.addItems("soya_lv1");
+            n++;
+         }
+         this.armsItems.loadEquip(this.armsItems.arr[0].id,0);
+         this.nowArmsData = this.armsItems.equArr[0];
+         var m:int = 0;
+         while(m < 1)
+         {
+            m++;
+         }
+         this.subItems.armsState = ["","","","","","","lock","lock"];
+         var m2:int = 0;
+         while(m2 < 1)
+         {
+            this.carItems.addItems(this.nowCarLabel);
+            m2++;
+         }
+         this.carItems.loadFirstEquip();
+         var chip0:GoodsItemsData = this.materialsItems.addItems("white_chip");
+         chip0.addArr = ["life_rate:5"];
+         this.materialsItems.addItems("superalloy_Z");
+         this.propsItems.addItems("rebirth_crystal",5);
+         this.extraData.init();
+         this.taskData.fleshTaskStr();
+         this.knowingData.init();
+         this.ghostData.init();
+         this.weekExtraData.init();
+         this.specialExtraData.init();
+         this.livenessData.init();
+         this.arenaData.init();
+         this.honorData.init();
+         this.vipData.init();
+         this.passData.init();
+         this.collectTaskData.init();
+         this.challengeTaskData.init();
+         this.weekTaskData.init();
+         this.playerData.init();
+         this.newLevelData.init();
+         this.fleshExp_Achieve();
+         this.setValue_byLevel();
+      }
+      
+      public function OverduePan() : *
+      {
+         this.carItems.OverduePan();
+      }
+      
+      public function newDayCtrl() : *
+      {
+         this.rankAdd.newDayCtrl();
+         this.giftData.newDayCtrl();
+         this.extraData.newDayCtrl();
+         this.specialExtraData.newDayCtrl();
+         this.arenaData.newDayCtrl();
+         this.vipData.newDayCtrl();
+         this.weekExtraData.newDayCtrl();
+      }
+      
+      public function getKnowingLevelUnLock() : int
+      {
+         if(this.modUnlockAll || this.modAllLevelsPassed)
+         {
+            return 9999;
+         }
+         return this.knowingData.levelsLock[this.nowDifficult];
+      }
+      
+      public function getGhostLevelUnLock() : int
+      {
+         if(this.modUnlockAll || this.modAllLevelsPassed)
+         {
+            return 9999;
+         }
+         return this.ghostData.levelsLock[this.nowDifficult];
+      }
+      
+      public function fleshExp_Achieve() : *
+      {
+         this.maxExp = this.getMustExp();
+         this.maxAchieve = Game.gameDefine.getAchieve(this.rankLevel);
+         this.rankAdd.inData_byLevel(this.rankLevel);
+         this.playerRank = Game.gameDefine.getRankName(this.rankLevel);
+      }
+
+      private function migrateAchieveCurveV2() : *
+      {
+         var oldMax:Number = this.getLegacyAchieveMax(this.rankLevel);
+         var newMax:Number = Game.gameDefine.getAchieve(this.rankLevel);
+         var oldValue:Number = Number(this.achieve);
+         if(this.rankLevel >= this.maxRankLevel || oldMax <= 0 || newMax <= 0)
+         {
+            return;
+         }
+         if(isNaN(oldValue) || oldValue < 0)
+         {
+            oldValue = 0;
+         }
+         oldValue = Math.min(oldValue,oldMax);
+         this.achieve = Math.max(0,Math.min(newMax - 1,Math.floor(oldValue / oldMax * newMax)));
+      }
+
+      private function getLegacyAchieveMax(rank0:int) : Number
+      {
+         var level1:int = rank0 + 1;
+         if(rank0 >= 24)
+         {
+            return 700000;
+         }
+         if(rank0 >= 19)
+         {
+            return 600000;
+         }
+         if(rank0 >= 15)
+         {
+            return 500000;
+         }
+         if(rank0 >= 14)
+         {
+            return level1 * level1 * 500 + 380000;
+         }
+         return level1 * level1 * 500;
+      }
+      
+      public function moveCompanionItem(type0:String,fromEquip0:Boolean,fromSite0:int,toEquip0:Boolean,toSite0:int,expectedId0:String="") : Boolean
+      {
+         if(!this.lieutenantUnlocked || fromSite0<0 || toSite0<0) return false;
+         var shared0:* = null; var equipped0:* = null; var limit0:int=2;
+         if(type0=="arms") { shared0=this.armsItems; equipped0=this.lieutenantMain; }
+         else if(type0=="sub") { shared0=this.subItems; equipped0=this.lieutenantSub; }
+         else if(type0=="car") { shared0=this.carItems; equipped0=this.lieutenantCar; limit0=1; }
+         else return false;
+         if(fromSite0 >= (fromEquip0 ? limit0 : shared0.bagMaxNum) || toSite0 >= (toEquip0 ? limit0 : shared0.bagMaxNum)) return false;
+         var sourceArr0:Array=fromEquip0 ? equipped0.equArr : shared0.arr;
+         var targetArr0:Array=toEquip0 ? equipped0.equArr : shared0.arr;
+         if(sourceArr0===targetArr0 && fromSite0==toSite0) return false;
+         var source0:* = null; var target0:* = null;
+         for(var i0:int=0;i0<sourceArr0.length;i0++) if(sourceArr0[i0].site==fromSite0) source0=sourceArr0[i0];
+         for(var j0:int=0;j0<targetArr0.length;j0++) if(targetArr0[j0].site==toSite0) target0=targetArr0[j0];
+         if(source0==null || (expectedId0!="" && source0.id!=expectedId0)) return false;
+         if(type0=="car" && ((toEquip0 && source0.skinB) || (fromEquip0 && target0!=null && target0.skinB))) return false;
+         if(type0=="arms" || type0=="sub")
+         {
+            if((toEquip0 && this.isCompanionUniqueWeapon(source0)) || (fromEquip0 && this.isCompanionUniqueWeapon(target0)))
+            {
+               if(Game.uiGroup!=null) Game.uiGroup.checkTip.showCheck2("副官无法装备独特武器",2);
+               return false;
+            }
+         }
+         sourceArr0.splice(sourceArr0.indexOf(source0),1);
+         if(target0!=null) { targetArr0.splice(targetArr0.indexOf(target0),1); target0.site=fromSite0; sourceArr0.push(target0); }
+         source0.site=toSite0; targetArr0.push(source0);
+         return true;
+      }
+      public function isCompanionUniqueWeapon(item0:ArmsItemsData) : Boolean
+      {
+         if(item0==null) return false;
+         if(item0.define==null) item0.inData_byDefine();
+         return item0.define.uniqueLabel!="";
+      }
+      // 仅建立局内使用的装备视图，不改共享背包、物品site或已保存装备。
+      public function getCompanionCombatWeapons(group0:ArmsItemsDataGroup) : ArmsItemsDataGroup
+      {
+         var result0:ArmsItemsDataGroup=new ArmsItemsDataGroup();
+         for each(var item0:ArmsItemsData in group0.equArr)
+         {
+            if(!this.isCompanionUniqueWeapon(item0)) result0.equArr.push(item0);
+         }
+         return result0;
+      }
+      public function ensureCompanionWeaponData() : void
+      {
+         var groups0:Array=[this.lieutenantMain,this.lieutenantSub];
+         for each(var group0:ArmsItemsDataGroup in groups0)
+         {
+            for each(var item0:ArmsItemsData in group0.equArr)
+            {
+               if(item0!=null && item0.define==null)
+               {
+                  item0.inData_byDefine();
+                  item0.fleshData();
+               }
+            }
+         }
+      }
+      public function getCompanionMaxLife() : Number
+      {
+         return this.lieutenantCar.equArr.length>0 ? this.lieutenantCar.equArr[0].getNowLife()*3 : 0;
+      }
+      public function getCompanionDefence() : Number
+      {
+         return this.lieutenantCar.equArr.length>0 ? this.lieutenantCar.equArr[0].getNowDefence() : 0;
+      }
+      public function getAllDps() : Number
+      {
+         return this.armsItems.getOneDps() + this.subItems.getAllDps();
+      }
+      
+      public function copy() : GameData
+      {
+         var gd0:GameData = new GameData();
+         gd0.inData_byObj(this);
+         return gd0;
+      }
+      
+      public function copyObj() : Object
+      {
+         var bty0:ByteArray = new ByteArray();
+         bty0.writeObject(this.copy());
+         bty0.position = 0;
+         return bty0.readObject();
+      }
+      
+      public function getFirstGameB() : Boolean
+      {
+         if(this.levelsLock[0] == 1)
+         {
+            return true;
+         }
+         return false;
+      }
+      
+      public function checkArms_byIDArr(arr0:Array) : String
+      {
+         var n:* = undefined;
+         var id0:String = null;
+         var aid0:ArmsItemsData = null;
+         for(n in arr0)
+         {
+            id0 = arr0[n];
+            aid0 = this.armsItems.getItemsByBase(id0,false);
+            if(aid0 is ArmsItemsData)
+            {
+               return aid0.cnName;
+            }
+            aid0 = this.subItems.getItemsByBase(id0,false);
+            if(aid0 is ArmsItemsData)
+            {
+               return aid0.cnName;
+            }
+         }
+         return "";
+      }
+      
+      public function getLifePer() : Number
+      {
+         return this.baseLifeVar + this.itemsAdd.lifeBall;
+      }
+      
+      public function fleshAdd_byItems(panGamingB:Boolean = false) : *
+      {
+         var card0:CarDefine = null;
+         var carda0:CarItemsData = null;
+         this.itemsAdd = new AllAdditionalData();
+         this.itemsAdd.addData(this.armsItems.getAdd());
+         this.itemsAdd.addData(this.subItems.getAdd());
+         this.honorData.fleshAdd();
+         this.itemsAdd.addData(this.honorData.add);
+         this.itemsAdd.addData(this.vipData.buffAdd);
+         this.itemsAdd.addData(this.giftData.GetStarAdd());
+         this.itemsAdd.addCarData(this.carItems.getAdd());
+         if(!(panGamingB || Game.gameState == "gaming"))
+         {
+            this.setLife(0);
+         }
+         if(Boolean(this.carItems.getNow()))
+         {
+            carda0 = this.carItems.getNow();
+            card0 = carda0.getArmsDefine();
+            this.carLife = carda0.getNowLife();
+            this.carDefence = carda0.getNowDefence();
+            this.carDefenceType = carda0.getDefenceType();
+         }
+         else
+         {
+            card0 = Game.defineGroup.getCarDefine("beetle");
+            this.carLife = card0.baseLife;
+            this.carDefence = card0.defenceValue;
+            this.carDefenceType = card0.defenceType;
+         }
+         this.baseLife = Game.gameDefine.getLife(this.level);
+         this.baseDefence = Game.gameDefine.getDefence(this.level);
+      }
+      
+      public function get maxLife() : Number
+      {
+         return (this.baseLife + this.foreverLife + this.carLife + this.itemsAdd.life_value + (this.testCoreEquipped ? 90000 : 0)) * (1 + (this.testCoreEquipped ? 2 : 0) + this.playerData.lifeAdd.value + this.itemsAdd.life_max + this.itemsAdd.lifeAdd + this.itemsAdd.allAdd + this.playerData.allAdd.value + this.rankAdd.attackAdd + Game.uiGroup.unionUI.GetBuildAddByType(1)) + this.armorEquippedCount()*1000;
+      }
+      
+      public function get maxDefence() : Number
+      {
+         return (this.carDefence + this.foreverDefence + this.itemsAdd.defence_max + (this.testCoreEquipped ? 90000 : 0)) * (1 + (this.testCoreEquipped ? 2 : 0) + this.playerData.defenceAdd.value + this.itemsAdd.defenceAdd + this.itemsAdd.defence_mul + this.itemsAdd.allAdd + this.playerData.allAdd.value + Game.uiGroup.unionUI.GetBuildAddByType(2)) + this.armorEquippedCount()*1000;
+      }
+      
+      public function getAllArmsAdd() : Number
+      {
+         return 1 + (this.testCoreEquipped ? 2 : 0) + this.playerData.attackAdd.value + this.playerData.allAdd.value + this.itemsAdd.attackAdd + this.itemsAdd.allAdd + this.rankAdd.attackAdd + Game.uiGroup.unionUI.GetBuildAddByType(0);
+      }
+      
+      public function getAllSubAdd() : Number
+      {
+         return 1 + (this.testCoreEquipped ? 2 : 0) + this.playerData.subAdd.value + this.playerData.allAdd.value + this.itemsAdd.subAdd + this.itemsAdd.allAdd + Game.uiGroup.unionUI.GetBuildAddByType(3);
+      }
+      
+      public function setLife(value:Number, way0:String = "add") : *
+      {
+         if(this.modGod && value < 0)
+         {
+            return;
+         }
+         var ml0:Number = this.maxLife;
+         if(way0 == "add")
+         {
+            this.nowLife += value;
+         }
+         else if(way0 == "value")
+         {
+            this.nowLife = value;
+         }
+         else if(way0 == "mul")
+         {
+            this.nowLife += value * ml0;
+         }
+         if(this.nowLife < 0)
+         {
+            this.nowLife = 0;
+         }
+         if(this.nowLife > ml0)
+         {
+            this.nowLife = ml0;
+         }
+      }
+      
+      public function addExp(value:Number) : *
+      {
+         this.addScore(value / 10); // 保留独立的战斗积分，不再积累经验或升级。
+      }
+      
+      
+      public function isHeadUnlocked(headId:String) : Boolean
+      {
+         var n:* = undefined;
+         if(headId == null || headId == "")
+         {
+            return false;
+         }
+         if(this.unlockedHeads == null)
+         {
+            this.unlockedHeads = ["s1","s2","s3"];
+         }
+         for(n in this.unlockedHeads)
+         {
+            if(this.unlockedHeads[n] == headId)
+            {
+               return true;
+            }
+         }
+         // default free heads
+         if(headId == "s1" || headId == "s2" || headId == "s3")
+         {
+            return true;
+         }
+         return false;
+      }
+
+      public function unlockHead(headId:String) : *
+      {
+         if(this.isHeadUnlocked(headId))
+         {
+            return;
+         }
+         if(this.unlockedHeads == null)
+         {
+            this.unlockedHeads = ["s1","s2","s3"];
+         }
+         this.unlockedHeads.push(headId);
+      }
+      public function addCoin(value:int) : *
+      {
+         var g1:* = this.GCoin;
+         var g2:* = this.GCoin2;
+         var zuobi0:Boolean = g1 != g2;
+         this.GCoin += value;
+         if(value > 0)
+         {
+            this.nowGCoin += value;
+         }
+         if(this.GCoin < 0)
+         {
+            this.GCoin = 0;
+         }
+         else if(this.GCoin >= 2000000000)
+         {
+            this.GCoin = 2000000000;
+         }
+         this.GCoin2 = this.GCoin;
+      }
+
+      public function shouldAutoSellChip(name0:String) : Boolean
+      {
+         if(name0 == null)
+         {
+            return false;
+         }
+         return this.autoSellWhiteChip && name0.indexOf("white_chip") >= 0 || this.autoSellGreenChip && name0.indexOf("green_chip") >= 0 || this.autoSellBlueChip && name0.indexOf("blue_chip") >= 0 || this.autoSellYellowChip && name0.indexOf("yellow_chip") >= 0 || this.autoSellOrangeChip && name0.indexOf("orange_chip") >= 0;
+      }
+
+      public function shouldAutoSellCar(color0:String) : Boolean
+      {
+         if(color0 == null)
+         {
+            return false;
+         }
+         return color0 == "white" && this.autoSellWhiteCar || color0 == "blue" && this.autoSellBlueCar || color0 == "yellow" && this.autoSellYellowCar || color0 == "orange" && this.autoSellOrangeCar || color0 == "green" && this.autoSellGreenCar;
+      }
+
+      public function addMCoin(value:int) : *
+      {
+         var g1:* = this.MCoin;
+         var g2:* = this.MCoin2;
+         var zuobi0:Boolean = g1 != g2;
+         this.MCoin += value;
+         if(value > 0)
+         {
+            this.totalEarnedMCoin += value;
+         }
+         if(this.MCoin < 0)
+         {
+            this.MCoin = 0;
+         }
+         this.MCoin2 = this.MCoin;
+      }
+      
+      public function addScore(value:int) : *
+      {
+         if(this.score < 100000000)
+         {
+            this.score += value;
+            this.nowScore += value;
+            if(this.score < 0)
+            {
+               this.score = 0;
+            }
+         }
+      }
+      
+      public function addKillNum(value:int) : *
+      {
+         this.nowKillNum += value;
+         this.weekTaskData.addKillNum(value);
+      }
+      
+      public function addAchieve(value:int) : *
+      {
+         var level0:int = 0;
+         this.maxAchieve = Game.gameDefine.getAchieve(this.rankLevel);
+         if(this.rankLevel < this.maxRankLevel)
+         {
+            this.achieve += value;
+            this.allAchieve += value;
+            this.nowAchieve += value;
+            level0 = this.rankLevel;
+            while(this.achieve >= this.maxAchieve)
+            {
+               if(this.rankLevel >= this.maxRankLevel)
+               {
+                  this.gotoMaxAchieve();
+                  break;
+               }
+               this.achieve -= this.maxAchieve;
+               ++this.rankLevel;
+               this.fleshExp_Achieve();
+               this.materialsItems.bagMaxNum += this.rankAdd.bag;
+            }
+            if(level0 < this.rankLevel)
+            {
+               this.rankAdd.upDataInitAll();
+               Game.uiGroup.changeUI.materialsUI.fleshAll();
+            }
+         }
+         else
+         {
+            this.gotoMaxAchieve();
+         }
+      }
+      
+      public function gotoMaxAchieve() : *
+      {
+         this.rankLevel = this.maxRankLevel;
+         this.achieve = this.maxAchieve;
+         this.allAchieve = Game.gameDefine.getAllAchieve(this.rankLevel);
+      }
+      
+      public function setValue_byLevel() : *
+      {
+         this.maxExp = this.getMustExp();
+         this.fleshAdd_byItems();
+         this.nowLife = this.maxLife;
+      }
+      
+      public function getMustExp() : Number
+      {
+         return 1; // 非零兼容分母，经验界面已撤下。
+      }
+      
+      public function getNowLevelUnlock() : int
+      {
+         if(this.modUnlockAll || this.modAllLevelsPassed)
+         {
+            return 9999;
+         }
+         return this.levelsLock[this.nowDifficult];
+      }
+      
+      public function getLevelUnlockB(diff0:int, level0:int, levelPack0:String = "") : Boolean
+      {
+         if(this.modUnlockAll || this.modAllLevelsPassed)
+         {
+            return true;
+         }
+         var bb0:Boolean = false;
+         var unlock_level0:int = 0;
+         var mustLevel:int = 0;
+         if(levelPack0 == "")
+         {
+            unlock_level0 = int(this.levelsLock[diff0]);
+            if(level0 <= unlock_level0)
+            {
+               bb0 = true;
+            }
+         }
+         else if(levelPack0 == "knowing")
+         {
+            if(diff0 == 0)
+            {
+               mustLevel = Game.gameDefine.getKnowingMustLevel(level0);
+               if(true) // 人物等级门槛已移除，关卡通关条件仍独立保留。
+               {
+                  bb0 = true;
+               }
+            }
+            else
+            {
+               unlock_level0 = int(this.knowingData.levelsLock[diff0]);
+               if(level0 <= unlock_level0)
+               {
+                  bb0 = true;
+               }
+            }
+         }
+         else if(levelPack0 == "ghost")
+         {
+            unlock_level0 = int(this.ghostData.levelsLock[diff0]);
+            if(level0 <= unlock_level0)
+            {
+               bb0 = true;
+            }
+         }
+         return bb0;
+      }
+      
+      public function get defenceHurtRedu() : Number
+      {
+         return this.getDefenceHurtRedu(this.maxDefence,this.level);
+      }
+      
+      public function getDefenceHurtRedu(def0:Number, level0:int) : Number
+      {
+         var d_ra2:Number = def0 / (def0 + (level0 + 1) * Game.gameDefine.getDefence_ra(level0));
+         if(d_ra2 > 0.9)
+         {
+            d_ra2 = 0.9;
+         }
+         return d_ra2;
+      }
+      
+      public function fleshBagFillShow() : *
+      {
+         if(this.materialsItems.arr.length >= this.materialsItems.bagMaxNum)
+         {
+            Game.uiGroup.showBagFill();
+         }
+         else
+         {
+            Game.uiGroup.hideBagFill();
+         }
+      }
+      
+      public function dataTimer() : *
+      {
+         var n:* = undefined;
+         var id0:ArmsItemsData = null;
+         var arr0:Array = this.armsItems.equArr;
+         for(n in arr0)
+         {
+            id0 = arr0[n];
+            id0.addEnergy(id0.maxEnergyRate / 6);
+         }
+         if(this.lifeRateB && this.lifeRateB2)
+         {
+            this.setLife(this.itemsAdd.life_rate / 6);
+         }
+         this.fleshBagFillShow();
+      }
+      
+      public function getHighDps_ExtraData() : *
+      {
+         var d0:HighDps_ExtraData = new HighDps_ExtraData();
+         d0.armsLabel = this.armsItems.getEquipList()[0];
+         d0.subArr = this.subItems.getEquipSiteList();
+         d0.carLabel = this.carItems.equArr[0].baseLabel;
+         d0.skillNum = this.skillLevel;
+         d0.group = this.groupData.name;
+         d0.playerName = this.playerName;
+         return d0;
+      }
+      
+      public function getHighArena_ExtraData() : HighArena_ExtraData
+      {
+         var d0:HighArena_ExtraData = new HighArena_ExtraData();
+         d0.arms = this.armsItems != null ? this.armsItems.getEquipList() : [];
+         d0.sub = this.subItems != null ? this.subItems.getEquipList() : [];
+         if(this.carItems != null && this.carItems.equArr != null && this.carItems.equArr.length > 0 && this.carItems.equArr[0] != null)
+         {
+            d0.car = this.carItems.equArr[0].baseLabel;
+         }
+         else
+         {
+            d0.car = "beetle";
+         }
+         d0.skill = this.skillLevel;
+         d0.group = this.groupData.name;
+         d0.name = this.playerName;
+         d0.dps = Math.ceil(this.getAllDps());
+         d0.life = Math.ceil(this.maxLife);
+         d0.defence = Math.ceil(this.maxDefence);
+         d0.head = this.headLabel;
+         d0.lv = this.level;
+         return d0;
+      }
+      
+      public function getHighLife_ExtraData() : *
+      {
+         var d0:HighLife_ExtraData = new HighLife_ExtraData();
+         d0.group = this.groupData.name;
+         d0.playerName = this.playerName;
+         return d0;
+      }
+      
+      public function getNiubiArms(type0:String) : *
+      {
+         var gd:ArmsItemsDataGroup = this.armsItems;
+         if(type0 == "top_sub")
+         {
+            gd = this.subItems;
+         }
+         var aid0:ArmsItemsData = gd.getMaxDpsArms();
+         var d0:HighArms_ExtraData = new HighArms_ExtraData();
+         d0.playerName = this.playerName;
+         if(Boolean(aid0))
+         {
+            d0.label = aid0.baseLabel;
+            d0.name = aid0.cnName;
+            d0.type = aid0.define.type;
+            d0.dps = Math.ceil(aid0.define.getAllDps());
+         }
+         else
+         {
+            d0 = null;
+         }
+         return d0;
+      }
+      
+      public function isLevelUnlock(diff0:int, level0:int) : Boolean
+      {
+         if(this.modUnlockAll || this.modAllLevelsPassed)
+         {
+            return true;
+         }
+         var page0:int = diff0 / 4;
+         var bb0:Boolean = false;
+         var p0:OnePackData = this.newLevelData[packName[page0]];
+         if(level0 < p0.lockNum)
+         {
+            return true;
+         }
+         return false;
+      }
+      
+      public function changeToNewLevel(diff0:int, level0:int) : Array
+      {
+         var max0:int = Game.gameData.levelsMax;
+         var max1:int = Game.gameData.knowingData.levelsMax;
+         var p0:int = int(diff0 / 4);
+         var p_name0:String = "p1";
+         var n_diff0:int = 0;
+         if(p0 == 0)
+         {
+            level0 = level0;
+         }
+         else if(p0 == 1)
+         {
+            level0 += max0;
+         }
+         else if(p0 == 2)
+         {
+            level0 += max0 + max1;
+         }
+         else
+         {
+            p_name0 = "p2";
+            n_diff0 = 1;
+         }
+         return [p_name0,level0,n_diff0 * 4 + diff0 % 4];
+      }
+      
+      public function isBeforeLevelUnlock(diff0:int, level0:int) : Boolean
+      {
+         if(this.modUnlockAll || this.modAllLevelsPassed)
+         {
+            return true;
+         }
+         var arr0:Array = this.changeToNewLevel(diff0,level0);
+         var page0:String = arr0[0];
+         level0 = int(arr0[1]);
+         var p0:OnePackData = this.newLevelData[page0];
+         if(level0 < p0.lockNum)
+         {
+            return true;
+         }
+         return false;
+      }
+      
+      public function getOneData_byType(type0:String) : *
+      {
+         var arr0:Array = null;
+         if(type0 == "lv")
+         {
+            return String(this.level + 1);
+         }
+         if(type0 == "dps")
+         {
+            return String(this.getAllDps());
+         }
+         if(type0 == "enemy")
+         {
+            return String(this.honorData.ac.killEnemyNum);
+         }
+         if(type0 == "level")
+         {
+            arr0 = this.levelsLock.concat([]);
+            if(arr0.length > 4)
+            {
+               arr0.pop();
+            }
+            return arr0.concat(this.knowingData.levelsLock).concat(this.ghostData.levelsLock);
+         }
+         return "";
+      }
+      
+      public function get level() : int
+      {
+         return 0;
+      }
+      
+      public function set level(value:int) : *
+      {
+         this.pcf.setAttribute("level",0);
+      }
+      
+      public function get level2() : int
+      {
+         return 0;
+      }
+      
+      public function set level2(value:int) : *
+      {
+         this._level2 = 8875256;
+      }
+      
+      public function get rankLevel() : int
+      {
+         return this.pcf.getAttribute("rankLevel");
+      }
+      
+      public function set rankLevel(value:int) : *
+      {
+         this.pcf.setAttribute("rankLevel",value);
+      }
+      
+      public function get nowExp() : Number
+      {
+         return 0;
+      }
+      
+      public function set nowExp(value:Number) : *
+      {
+         this.pcf.setAttribute("nowExp",0);
+      }
+      
+      public function get maxExp() : Number
+      {
+         return this.pcf.getAttribute("maxExp") - 737;
+      }
+      
+      public function set maxExp(value:Number) : *
+      {
+         this.pcf.setAttribute("maxExp",value + 737);
+      }
+      
+      public function get maxAchieve() : Number
+      {
+         return this.pcf.getAttribute("maxAchieve") - 737;
+      }
+      
+      public function set maxAchieve(value:Number) : *
+      {
+         this.pcf.setAttribute("maxAchieve",value + 737);
+      }
+      
+      public function get baseLife() : Number
+      {
+         return this.pcf.getAttribute("baseLife");
+      }
+      
+      public function set baseLife(value:Number) : *
+      {
+         this.pcf.setAttribute("baseLife",value);
+      }
+      
+      public function get carLife() : Number
+      {
+         return this.pcf.getAttribute("carLife");
+      }
+      
+      public function set carLife(value:Number) : *
+      {
+         this.pcf.setAttribute("carLife",value);
+      }
+      
+      public function get foreverLife() : Number
+      {
+         return this._foreverLife / this.vv;
+      }
+      
+      public function set foreverLife(value:Number) : *
+      {
+         this._foreverLife = value * this.vv;
+      }
+      
+      public function get nowLife() : Number
+      {
+         return this.pcf.getAttribute("nowLife");
+      }
+      
+      public function set nowLife(value:Number) : *
+      {
+         this.pcf.setAttribute("nowLife",value);
+      }
+      
+      public function get carDefence() : Number
+      {
+         return this.pcf.getAttribute("carDefence");
+      }
+      
+      public function set carDefence(value:Number) : *
+      {
+         this.pcf.setAttribute("carDefence",value);
+      }
+      
+      public function get foreverDefence() : Number
+      {
+         return this._foreverDefence / this.vv;
+      }
+      
+      public function set foreverDefence(value:Number) : *
+      {
+         this._foreverDefence = value * this.vv;
+      }
+      
+      public function get GCoin() : Number
+      {
+         return this.pcf.getAttribute("GCoin") - 737;
+      }
+      
+      public function set GCoin(value:Number) : *
+      {
+         this.pcf.setAttribute("GCoin",value + 737);
+      }
+      
+      public function get GCoin2() : Number
+      {
+         return this.pcf.getAttribute("GCoin2");
+      }
+      
+      public function set GCoin2(value:Number) : *
+      {
+         this.pcf.setAttribute("GCoin2",value);
+      }
+      
+      public function get MCoin() : Number
+      {
+         var value:Number = this.pcf.getAttribute("MCoin");
+         if(isNaN(value))
+         {
+            this.pcf.setAttribute("MCoin",0);
+            this.pcf.setAttribute("MCoin2",0);
+            return 0;
+         }
+         return value;
+      }
+      
+      public function set MCoin(value:Number) : *
+      {
+         if(isNaN(value))
+         {
+            value = 0;
+            this.pcf.setAttribute("MCoin2",0);
+         }
+         this.pcf.setAttribute("MCoin",value);
+      }
+      
+      public function get MCoin2() : Number
+      {
+         return this.pcf.getAttribute("MCoin2");
+      }
+      
+      public function set MCoin2(value:Number) : *
+      {
+         if(isNaN(value))
+         {
+            value = 0;
+         }
+         this.pcf.setAttribute("MCoin2",value);
+      }
+      
+      public function get score() : int
+      {
+         return Math.floor(int(TextWay.getText(this._score)));
+      }
+      
+      public function set score(value:int) : *
+      {
+         this._score = TextWay.toCode(String(Math.floor(value)));
+      }
+      
+      public function get achieve() : int
+      {
+         return this.pcf.getAttribute("achieve");
+      }
+      
+      public function set achieve(value:int) : *
+      {
+         this.pcf.setAttribute("achieve",value);
+      }
+
+      public function getWeaponLoadUsed() : Number
+      {
+         var total0:Number=0;
+         for each(var group0:ArmsItemsDataGroup in [this.armsItems,this.subItems])
+            for each(var item0:ArmsItemsData in group0.equArr) total0+=item0.getLoadCost();
+         return total0 + this.armorEquippedCount();
+      }
+
+      public function getWeaponLoadLimit(withCore0:Boolean = true) : Number
+      {
+         var car0:CarItemsData=this.carItems.getEquipBySite(0);
+         var base0:Number=car0 == null ? 6 : car0.getBaseLoadPoints();
+         return base0 + (withCore0 && this.testCoreEquipped ? 99 : 0);
+      }
+
+      public static function armorIndex(id0:String) : int
+      {
+         for(var i0:int=0;i0<6;i0++) if(id0=="armor_test_"+i0) return i0;
+         return -1;
+      }
+      public function armorEquippedCount(type0:int=-1) : int
+      {
+         var n0:int=0;
+         for each(var a0:int in this.armorSlots) if(a0>=0 && (type0<0 || type0==a0)) n0++;
+         return n0;
+      }
+      public function armorTotalCount() : int
+      {
+         var n0:int=0; for each(var a0:int in this.armorCounts) n0+=a0; return n0;
+      }
+      public function moveArmor(type0:int,from0:int,to0:int) : Boolean
+      {
+         if(from0 < -1 || from0>2 || to0 < -1 || to0>2 || from0==to0) return false;
+         if(from0>=0) type0=int(this.armorSlots[from0]);
+         if(type0<0 || type0>=6) return false;
+         if(from0<0 && this.armorCounts[type0]<=this.armorEquippedCount(type0)) return false;
+         if(to0>=0)
+         {
+            if(from0<0 && int(this.armorSlots[to0])<0 && this.getWeaponLoadUsed()+1>this.getWeaponLoadLimit()) return false;
+            var old0:int=int(this.armorSlots[to0]);
+            if(from0>=0) this.armorSlots[from0]=old0;
+            this.armorSlots[to0]=type0;
+         }
+         else if(from0>=0) this.armorSlots[from0]=-1;
+         return true;
+      }
+      public function getCoreAttack() : Number { return this.testCoreEquipped ? 90000 : 0; }
+      public function hasThunderChip() : Boolean
+      {
+         return this.projectionEquippedCount(0)>0;
+      }
+
+      public function projectionAtSlot(slot0:int) : int { return this.testCoreEquipped && slot0>=0 && slot0<4 ? int(this.projectionSlots[slot0]) : -1; }
+      public function projectionEquippedCount(skill0:int = -1) : int
+      {
+         var n0:int=0; for(var i0:int=0;i0<4;i0++) if(this.projectionAtSlot(i0)>=0 && (skill0<0 || this.projectionAtSlot(i0)==skill0)) n0++;
+         return n0;
+      }
+      public function projectionDescription(skill0:int) : String
+      {
+         if(skill0<0 || skill0>=6) return "空技能槽";
+         var d0:Object=projectionDefinitions[skill0];
+         return d0.name+"："+d0.skill+"；每次命中造成芯核攻击"+(d0.mul*100)+"%伤害，保留敌方减伤。冷却30秒；装备占用能量1点，局内不消耗。";
+      }
+   }
+}
